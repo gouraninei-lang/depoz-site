@@ -1,0 +1,134 @@
+<!-- {"titre": "Aide et questions fréquentes · Depoz", "description": "Une question sur un passage, un paiement ou ton compte Depoz ? Les réponses pour les vendeurs et les Depozeurs, et contact@depozcolis.fr, réponse sous 24 h.", "nav": "support"} -->
+<style>
+  .support-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1.5px solid var(--nuit); max-width: 860px; margin-top: clamp(36px, 5vw, 56px); }
+  .support-contact > div { padding: 22px 0 4px; }
+  .support-contact > div + div { padding-left: clamp(20px, 4vw, 48px); border-left: 1px solid var(--bord); }
+  .support-contact dt { font-size: 15px; color: var(--gris); }
+  .support-contact dd { margin-top: 6px; font-family: var(--titre); font-weight: 700; font-size: clamp(21px, 2.2vw, 27px); letter-spacing: -0.025em; line-height: 1.2; }
+  .support-contact dd a { color: var(--cobalt); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+  .support-contact dd small { display: block; margin-top: 6px; font-family: var(--corps); font-weight: 400; font-size: 15px; letter-spacing: 0; color: var(--gris); }
+  .support-sommaire { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 28px; font-weight: 600; }
+  .support-sommaire a { color: var(--nuit); text-decoration: underline; text-decoration-color: var(--bord); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .support-sommaire a:hover { text-decoration-color: var(--cobalt); }
+  .support-groupe .titre-l { position: sticky; top: calc(var(--entete) + 24px); }
+  .support-large { max-width: 820px; }
+  .support-liste { margin-top: 8px; }
+  .support-liste li + li { margin-top: 4px; }
+  #suppression .garanties h3 { font-size: clamp(24px, 2.6vw, 32px); }
+  @media (max-width: 860px) { .support-groupe .titre-l { position: static; } }
+  @media (max-width: 620px) {
+    .support-contact { grid-template-columns: 1fr; }
+    .support-contact > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--bord); margin-top: 18px; }
+  }
+</style>
+
+<section class="tete-page">
+  <div class="wrap">
+    <h1 class="titre-xl">On te répond sous 24 h.</h1>
+    <p class="chapo">Une question sur un passage, un paiement ou ton compte : écris-nous. Les réponses les plus fréquentes sont juste en dessous.</p>
+    <dl class="support-contact">
+      <div><dt>Par e-mail</dt><dd><a href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a><small>Réponse sous 24 h.</small></dd></div>
+      <div><dt>Depuis l’app</dt><dd>Onglet Compte, puis Aide<small>Sur iPhone et Android.</small></dd></div>
+    </dl>
+    <nav class="support-sommaire" aria-label="Rubriques de l’aide">
+      <a href="#vendeurs">Vendeurs</a>
+      <a href="#depozeurs">Depozeurs</a>
+      <a href="#compte">Compte et données</a>
+      <a href="#suppression">Supprimer mon compte</a>
+    </nav>
+  </div>
+</section>
+
+<section class="sec sec--papier support-groupe" id="vendeurs" aria-labelledby="vendeurs-titre">
+  <div class="wrap duo duo--etroit">
+    <div><h2 class="titre-l" id="vendeurs-titre">Vendeurs</h2></div>
+    <div class="faq">
+      <details><summary>Comment se passe un passage ?</summary><p>Tu réserves. Un Depozeur vérifié récupère tes colis chez toi et les dépose au point relais. Tu reçois la photo du reçu.</p></details>
+      <details><summary>Mes colis doivent-ils être prêts ?</summary><p>Oui : emballés, fermés et étiquetés (ou avec le QR code de dépôt).</p></details>
+      <details><summary>Je n’ai pas d’imprimante, c’est possible ?</summary><p>Oui. Fais une capture du QR code de dépôt Vinted : ton Depozeur le montre sur son téléphone au relais. Rien à imprimer.</p></details>
+      <details><summary>Je ne serai pas là, c’est possible ?</summary><p>Oui. Laisse ton sac fermé devant ta porte ou chez ton gardien. Tu reçois une photo à l’enlèvement et une au dépôt.</p></details>
+      <details><summary>Et si je suis absent ?</summary><p>Ton Depozeur attend 10 minutes et t’appelle. Sans réponse, le passage reste dû.</p></details>
+      <details><summary>Et si mon relais est plein ou fermé ?</summary><p>Ton Depozeur dépose au point le plus proche du même transporteur.</p></details>
+      <details><summary>Combien ça coûte ?</summary>
+        <div>
+          <p>3,49 € le passage, pour 1 ou 2 colis.</p>
+          <ul class="puces support-liste">
+            <li>+ 0,50 € par colis à partir du 3<sup>e</sup>.</li>
+            <li>+ 1,00 € si le point de dépôt le plus proche du transporteur (bureau de poste, relais commerçant ou casier) est à plus de 1,5 km de l’adresse d’enlèvement.</li>
+          </ul>
+          <p>Fidélité : après 10 passages payés et déposés, le suivant est à −50 %.</p>
+        </div>
+      </details>
+      <details><summary>Faut-il recharger un crédit ?</summary><p>Non. Tu paies chaque passage quand tu réserves. Si tu envoies souvent, le carnet de 10 passages coûte 29,90 €, sans abonnement et sans expiration.</p></details>
+      <details><summary>C’est quoi le Carnet Pro ?</summary><p>20 passages pour 57,90 €. Sans abonnement, sans expiration : tu les utilises quand tu veux.</p></details>
+      <details><summary>Et si mes colis ne sont pas déposés à temps ?</summary><p>S’ils ne sont pas déposés une heure après la fin de ton créneau (ou à 22 h pour un passage « dès que possible »), tu obtiens depuis l’app le remboursement du passage. Tes colis sont quand même déposés au plus vite.</p></details>
+      <details><summary>Et si un colis est perdu ?</summary><p>Entre la photo d’enlèvement et la photo du dépôt, un colis perdu, volé ou abîmé est indemnisé sur justificatif, dans la limite de son prix de vente et jusqu’à 100 € par colis. Écris-nous dans les 7 jours à <a class="lien" href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a>.</p></details>
+      <details><summary>Qui sont les Depozeurs ?</summary><p>Des particuliers de 18 ans ou plus, vérifiés par pièce d’identité et selfie.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="depozeurs" aria-labelledby="depozeurs-titre">
+  <div class="wrap"><div class="suite--large support-large">
+    <div class="suite">
+      <h2 class="titre-l" id="depozeurs-titre">Depozeurs</h2>
+      <p class="chapo">Tu déposes des colis sur un trajet que tu fais déjà, et tu reçois une participation aux frais.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Qui peut devenir Depozeur ?</summary><div><p>Tout particulier de 18 ans ou plus. Tu ajoutes ta pièce d’identité et un selfie pour être vérifié.</p><p>Pas besoin d’être auto-entrepreneur : aucun SIRET n’est demandé. Tu déposes des colis en cotransportage, sur un trajet que tu fais déjà.</p></div></details>
+      <details><summary>Comment recevoir des demandes ?</summary><p>Passe en ligne depuis l’accueil de l’app. On te prévient dès qu’une demande arrive près de toi.</p></details>
+      <details><summary>Où déposer les colis ?</summary><p>L’app te montre les points de dépôt les plus proches pour chaque transporteur.</p></details>
+      <details><summary>Quelles demandes puis-je prendre ?</summary><p>Celles qui sont sur un trajet que tu fais déjà : c’est le principe du cotransportage. La limite est de 12 dépôts sur 7 jours glissants.</p></details>
+      <details><summary>Et si le vendeur est absent ?</summary><p>Attends 10 minutes et appelle-le. Sans réponse, signale son absence dans l’app : tu reçois 2,00 €.</p></details>
+      <details><summary>Combien je reçois ?</summary>
+        <div>
+          <p>Ta participation aux frais : 2,40 € par passage.</p>
+          <ul class="puces support-liste">
+            <li>+ 0,30 € par colis à partir du 3<sup>e</sup>.</li>
+            <li>+ 0,80 € si le point de dépôt est à plus de 1,5 km.</li>
+            <li>+ 0,50 € par demande à partir de la 3<sup>e</sup> acceptée dans la journée.</li>
+            <li>2,00 € si le vendeur est absent.</li>
+          </ul>
+          <p>Les pourboires sont à 100 % pour toi.</p>
+        </div>
+      </details>
+      <details><summary>Quand est-ce que je reçois mon argent ?</summary><p>Après chaque dépôt, ta participation arrive dans ton porte-monnaie Depoz. Tu la vires vers ton compte bancaire quand tu veux, gratuitement, dès 5,00 €.</p></details>
+      <details><summary>Pourquoi un selfie ?</summary><p>Pour vérifier que c’est bien toi. Les vendeurs te font plus confiance.</p></details>
+    </div>
+    <p><a class="lien" href="/depozeurs.html">Tout savoir pour devenir Depozeur</a></p>
+  </div></div>
+</section>
+
+<section class="sec sec--papier" id="compte" aria-labelledby="compte-titre">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l" id="compte-titre">Compte et données</h2>
+      <p class="chapo">Qui voit quoi, et combien de temps on le garde.</p>
+      <p><a class="lien" href="/confidentialite.html">Lire la politique de confidentialité</a></p>
+    </div>
+    <div class="faq">
+      <details><summary>Qui voit mon adresse et mon numéro ?</summary><p>Seulement le Depozeur qui accepte ta demande, et seulement après l’avoir acceptée.</p></details>
+      <details><summary>Que deviennent les photos ?</summary><p>Les photos de tes demandes sont privées. Elles sont supprimées après 90 jours.</p></details>
+      <details><summary>Et ma pièce d’identité, si je suis Depozeur ?</summary><p>Elle est supprimée une fois le contrôle fait.</p></details>
+      <details><summary>Où sont stockées mes données ?</summary><p>Dans l’Union européenne, chez Supabase. Le paiement passe par Stripe : Depoz ne voit jamais ton numéro de carte.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec nuit" id="suppression" aria-labelledby="suppression-titre">
+  <div class="wrap suite--large">
+    <h2 class="titre-l" id="suppression-titre">Supprimer ton compte et tes données</h2>
+    <div class="garanties">
+      <div>
+        <h3>Dans l’app</h3>
+        <p>Onglet Compte, puis Supprimer mon compte. La suppression est immédiate.</p>
+      </div>
+      <div>
+        <h3>Sans l’app</h3>
+        <p>Écris à <a class="lien" href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a> depuis l’adresse e-mail de ton compte, ou en indiquant son numéro de téléphone. On supprime le compte, les adresses, les photos et la position sous 30 jours au plus.</p>
+      </div>
+    </div>
+    <p class="note">Seules les factures sont conservées 10 ans, comme la loi l’impose, sans photo ni adresse.</p>
+    <p><a class="btn btn--contour" href="/suppression-compte.html">Tout savoir sur la suppression de ton compte</a></p>
+  </div>
+</section>

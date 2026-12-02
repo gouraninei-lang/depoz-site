@@ -1,0 +1,42 @@
+<!-- {"titre": "Me prévenir du lancement · Depoz", "description": "Depoz ouvre d’abord à Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail et ton code postal : un seul message, le jour de l’ouverture.", "bande": "aucune"} -->
+<style>
+  .lancement-haut { padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(56px, 6vw, 88px); }
+  .lancement-haut .duo { align-items: center; }
+  .lancement-haut .titre-l { max-width: 12em; }
+  .lancement-points { margin-top: clamp(28px, 3vw, 40px); border-top: 1.5px solid rgba(255,255,255,.7); max-width: 34em; }
+  .lancement-points > div { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.28); }
+  .lancement-points dt { font-weight: 600; }
+  .lancement-points dd { margin-top: 2px; color: #E3E8FF; font-size: 16px; }
+  .lancement-haut .etiquette { justify-self: end; }
+  @media (max-width: 860px) { .lancement-haut .etiquette { justify-self: stretch; } }
+</style>
+
+<section class="prevenir lancement-haut" aria-labelledby="lancement-titre">
+  <div class="wrap duo">
+    <div>
+      <h1 class="titre-l" id="lancement-titre">On t’écrit le jour où Depoz ouvre chez toi.</h1>
+      <p class="chapo">Depoz ouvre d’abord à Strasbourg et ses alentours, quartier par quartier.</p>
+      <dl class="lancement-points">
+        <div><dt>Ton code postal</dt><dd>Après Strasbourg, on aimerait ouvrir d’autres villes, là où il y a le plus d’inscrits.</dd></div>
+        <div><dt>Ton e-mail</dt><dd>Un seul message, le jour de l’ouverture. Supprimé sur simple demande.</dd></div>
+        <div><dt>Tu veux devenir Depozeur ?</dt><dd>Même formulaire : choisis « Devenir Depozeur ».</dd></div>
+      </dl>
+    </div>
+    {{ETIQUETTE}}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo duo--etroit">
+    <div class="suite">
+      <h2 class="titre-l">Avant de t’inscrire</h2>
+      <p><a class="lien" href="/comment-ca-marche.html">Voir comment ça marche</a></p>
+    </div>
+    <div class="faq">
+      <details><summary>C’est gratuit ?</summary><p>Oui, t’inscrire sur la liste ne coûte rien. Une fois Depoz ouvert, tu paies seulement les passages que tu réserves : 3,49 € pour 1 ou 2 colis, sans abonnement.</p></details>
+      <details><summary>Quand est-ce que Depoz ouvre ?</summary><p>Aucune date n’est annoncée. L’application arrive bientôt sur l’App Store et Google Play. Si tu es inscrit, tu reçois un e-mail le jour où Depoz ouvre près de chez toi.</p></details>
+      <details><summary>Et si je n’habite pas à Strasbourg ?</summary><p>Inscris-toi quand même. Après Strasbourg et ses alentours, on aimerait ouvrir d’autres villes, en commençant par celles où il y a le plus d’inscrits. Ton code postal compte.</p></details>
+      <details><summary>Comment me désinscrire ?</summary><p>Écris à <a class="lien" href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a> : on supprime ton e-mail de la liste. Sans demande de ta part, tu ne reçois de toute façon qu’un message, le jour de l’ouverture.</p></details>
+    </div>
+  </div>
+</section>

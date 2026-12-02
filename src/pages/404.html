@@ -1,0 +1,25 @@
+<!-- {"titre": "Page introuvable · Depoz", "description": "Cette page n’existe pas ou a été déplacée. Retrouve l’accueil de Depoz ou les réponses aux questions fréquentes dans l’aide.", "noindex": true, "bande": "aucune"} -->
+<style>
+  .p404 { background: var(--papier); }
+  .p404 .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; gap: 24px; min-height: min(680px, calc(100svh - var(--entete))); padding-top: 48px; padding-bottom: 48px; }
+  .p404 .titre-xl { font-size: clamp(42px, 6.4vw, 84px); max-width: 10em; }
+  .p404 .chapo { margin-top: 24px; max-width: 28em; }
+  .p404 .actions { margin-top: 32px; }
+  .p404 .note { margin-top: 28px; color: var(--gris); }
+  @media (max-width: 900px) { .p404 .wrap { grid-template-columns: 1fr; min-height: 0; gap: 0; } .p404 .vitrine { margin-top: 48px; height: 260px; } }
+</style>
+
+<section class="p404">
+  <div class="wrap">
+    <div>
+      <h1 class="titre-xl">Cette page n’est jamais arrivée au relais.</h1>
+      <p class="chapo">Pas de photo d’enlèvement, pas de reçu de dépôt : on ne sait pas où elle est passée. L’adresse est peut-être mal écrite, ou la page a changé de place.</p>
+      <div class="actions">
+        <a class="btn btn--nuit" href="/">Revenir à l’accueil</a>
+        <a class="lien" href="/support.html">Aide et questions fréquentes</a>
+      </div>
+      <p class="note">Erreur 404. Tes colis, eux, ont droit à deux photos.</p>
+    </div>
+    <div class="vitrine vitrine--petite" aria-hidden="true"></div>
+  </div>
+</section>

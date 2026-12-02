@@ -1,0 +1,205 @@
+<!-- {"titre": "Garanties et confiance · Depoz", "description": "Qui passe chez toi, ce que couvrent la garantie de dépôt et la garantie colis (jusqu’à 100 € par colis), ce que deviennent tes données : les conditions exactes.", "nav": "garanties"} -->
+<style>
+  .garanties-vue-titre { margin-top: clamp(56px, 7vw, 96px); }
+  .garanties-vue { margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); }
+  .garanties-vue li { padding-top: 18px; border-top: 2px solid var(--bord); }
+  .garanties-vue li:nth-child(2) { border-top-color: var(--cobalt); }
+  .garanties-vue b { display: block; font-family: var(--titre); font-weight: 700; font-size: 21px; letter-spacing: -0.02em; line-height: 1.2; }
+  .garanties-vue p { margin-top: 10px; color: var(--gris); max-width: 34ch; }
+  .garanties-vue li:nth-child(2) p { color: var(--nuit); }
+  .garanties-delais { margin-top: 8px; }
+  .garanties-segment { margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr); gap: 0; }
+  .garanties-segment li { position: relative; padding: 26px 20px 0 0; border-top: 2px dashed rgba(255,255,255,.32); }
+  .garanties-segment li.couvert { border-top: 8px solid var(--lime); margin-top: -3px; padding-left: 0; padding-right: 0; }
+  .garanties-segment li.couvert::before, .garanties-segment li.couvert::after { content: ""; position: absolute; top: -14px; width: 20px; height: 20px; border-radius: 50%; background: var(--nuit); box-shadow: inset 0 0 0 5px var(--lime); }
+  .garanties-segment li.couvert::before { left: -10px; }
+  .garanties-segment li.couvert::after { right: -10px; }
+  .garanties-segment b { display: block; font-family: var(--titre); font-weight: 700; font-size: 20px; letter-spacing: -0.02em; line-height: 1.2; }
+  .garanties-segment li.couvert b { color: var(--lime); }
+  .garanties-segment li:last-child { padding-left: 28px; }
+  .garanties-segment p { margin-top: 8px; color: #C3CBE4; font-size: 15.5px; max-width: 30ch; }
+  .garanties-segment .garanties-bornes { max-width: none; margin-top: 0; display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; font-size: 14.5px; font-weight: 600; color: #fff; }
+  .garanties-bornes span:last-child { text-align: right; }
+  .garanties-colis { margin-top: clamp(48px, 6vw, 80px); }
+  .garanties-colis .faits dd { color: #fff; }
+  .garanties-mail { color: var(--nuit); }
+  .garanties-donnees .faits dd { font-size: 20px; }
+  @media (max-width: 760px) {
+    .garanties-vue { grid-template-columns: 1fr; gap: 26px; }
+    .garanties-segment { grid-template-columns: 1fr; }
+    .garanties-segment li { padding: 0 0 24px 26px; border-top: 0; border-left: 2px dashed rgba(255,255,255,.32); }
+    .garanties-segment li.couvert { border-top: 0; border-left: 8px solid var(--lime); margin: 0 0 0 -3px; padding: 0 0 24px 23px; }
+    .garanties-segment li.couvert::before { left: -14px; top: -10px; }
+    .garanties-segment li.couvert::after { left: -14px; right: auto; top: auto; bottom: -10px; }
+    .garanties-segment li:last-child { padding: 24px 0 0 26px; }
+    .garanties-segment li.couvert { padding-top: 24px; }
+    .garanties-segment li.couvert { display: flex; flex-direction: column; }
+    .garanties-segment .garanties-bornes { display: contents; }
+    .garanties-debut { order: 0; margin-bottom: 10px; }
+    .garanties-segment li.couvert b { order: 1; }
+    .garanties-quoi { order: 2; }
+    .garanties-segment span.garanties-fin { order: 3; margin-top: 12px; text-align: left; }
+  }
+</style>
+
+<section class="tete-page">
+  <div class="wrap">
+    <h1 class="titre-xl">Confier tes colis, en sachant à qui.</h1>
+    <p class="chapo">Qui passe chez toi, ce que couvrent les deux garanties, ce que deviennent tes données. Tout est ici, avec les conditions exactes.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="duo duo--etroit">
+      <h2 class="titre-l">Qui passe chez toi.</h2>
+      <div class="suite">
+        <p class="chapo">Un Depozeur : un particulier de 18 ans ou plus, vérifié par sa pièce d’identité et un selfie.</p>
+        <div class="texte">
+          <p>Il envoie les deux depuis l’app. Un contrôle automatique vérifie qu’un visage est bien visible, puis l’équipe Depoz compare le selfie et la pièce. La pièce d’identité est supprimée dès que ce contrôle est fait. Depoz peut désactiver un compte à tout moment.</p>
+          <p>Après chaque dépôt, tu peux laisser un avis sur ton Depozeur. En cas de fraude, de vol ou de comportement dangereux, Depoz peut suspendre son accès.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="titre-m garanties-vue-titre">Ce qu’il voit de toi, et à quel moment.</h3>
+    <ol class="garanties-vue">
+      <li>
+        <b>Quand tu publies ta demande</b>
+        <p>Ton prénom, ta photo de profil si tu en as mis une, le nombre de colis, le créneau et ta zone. Pas ton adresse.</p>
+      </li>
+      <li>
+        <b>Quand il accepte</b>
+        <p>Ton adresse précise et ton numéro de téléphone, pour venir chez toi et te joindre. Pas avant.</p>
+      </li>
+      <li>
+        <b>Pendant le passage</b>
+        <p>C’est toi qui le vois : sa position s’affiche dans ton app. Seule sa dernière position est conservée.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap duo duo--centre">
+    <figure class="photo">
+      <img src="/img/seuil.jpg" alt="Deux colis fermés posés devant une porte d’immeuble, en fin de journée." width="1000" height="909" loading="lazy">
+    </figure>
+    <div class="suite">
+      <h2 class="titre-l">Deux photos font foi.</h2>
+      <p class="chapo">Une à l’enlèvement, une au dépôt. Elles marquent le début et la fin de la garantie colis.</p>
+      <div class="texte">
+        <p>La première montre tes colis au moment où le Depozeur les prend. La seconde est la photo du reçu, au point de dépôt. Tu reçois les deux dans l’app.</p>
+        <p>Elles sont privées : seuls toi, ton Depozeur et, en cas de litige, l’équipe Depoz peuvent les voir. Elles sont supprimées 90 jours après la demande.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Pas déposé à temps, passage remboursé.</h2>
+      <p class="chapo">C’est la garantie de dépôt. Elle se calcule à partir du moment que tu as choisi en réservant.</p>
+      <div class="texte">
+        <p>Passé l’heure limite, tu demandes le remboursement depuis l’app : le prix du passage revient sur ton crédit Depoz. Tes colis sont quand même déposés au plus vite.</p>
+        <p>Tant qu’aucun Depozeur n’a accepté ta demande, tu peux aussi l’annuler gratuitement.</p>
+      </div>
+    </div>
+    <div class="suite suite--large">
+      <dl class="faits garanties-delais">
+        <div><dt>Créneau de 18 h à 19 h<small>Pas déposés une heure après la fin du créneau : remboursé.</small></dt><dd>20 h</dd></div>
+        <div><dt>« Dès que possible »<small>Pas déposés à 22 h le jour du passage : remboursé.</small></dt><dd>22 h</dd></div>
+      </dl>
+      <div class="suite">
+        <h3 class="titre-m">Quand le passage reste dû</h3>
+        <ul class="puces texte">
+          <li>Tu es absent et injoignable après 10 minutes d’attente et un appel du Depozeur.</li>
+          <li>Le sac laissé devant ta porte ou chez ton gardien est introuvable.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec nuit">
+  <div class="wrap">
+    <div class="suite">
+      <h2 class="titre-l">Colis perdu, volé ou abîmé : jusqu’à 100 € par colis.</h2>
+      <p class="chapo">C’est la garantie colis. Elle couvre chaque colis entre la photo d’enlèvement et la photo du dépôt. Depoz la prend en charge directement.</p>
+    </div>
+
+    <ol class="garanties-segment">
+      <li>
+        <b>Avant l’enlèvement</b>
+        <p>Tes colis sont encore chez toi, ou dans ton sac devant la porte. Pas encore couverts.</p>
+      </li>
+      <li class="couvert">
+        <p class="garanties-bornes"><span class="garanties-debut">Photo d’enlèvement</span><span class="garanties-fin">Photo du reçu</span></p>
+        <b>Couvert par Depoz</b>
+        <p class="garanties-quoi">Perte, vol ou dommage : indemnisation sur justificatif.</p>
+      </li>
+      <li>
+        <b>Après le dépôt</b>
+        <p>L’acheminement relève du transporteur et de la plateforme de vente.</p>
+      </li>
+    </ol>
+
+    <div class="duo garanties-colis">
+      <dl class="faits">
+        <div><dt>Plafond par colis<small>Dans la limite du prix de vente de l’article.</small></dt><dd>100 €</dd></div>
+        <div><dt>Délai pour réclamer<small>Par e-mail à contact@depozcolis.fr, avec ton justificatif.</small></dt><dd>7 jours</dd></div>
+      </dl>
+      <div class="suite">
+        <div class="texte">
+          <p><strong>Un exemple.</strong> Tu as vendu une veste 35 €. Le colis est perdu entre les deux photos : tu es indemnisé jusqu’à 35 €, pas au-delà.</p>
+          <p><strong>Ton sac devant la porte.</strong> Si tu laisses tes colis dans un sac fermé devant ta porte ou chez ton gardien, la garantie démarre à la photo d’enlèvement. Si le sac a disparu avant le passage du Depozeur, elle ne s’applique pas, et le passage reste dû.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Ce que les garanties ne couvrent pas.</h2>
+      <ul class="puces texte">
+        <li>Les colis interdits : objets illégaux, dangereux ou inflammables, animaux, denrées périssables, espèces.</li>
+        <li>Un objet de plus de 100 € confié sans accord écrit préalable de Depoz. Même avec cet accord, la garantie colis reste plafonnée à 100 €.</li>
+        <li>Tout ce qui arrive après le dépôt : c’est l’affaire du transporteur et de la plateforme de vente.</li>
+        <li>Une vente annulée parce que la demande a été faite moins de 24 h avant la date limite de dépôt fixée par la plateforme.</li>
+      </ul>
+    </div>
+    <div class="cadre cadre--lime suite">
+      <h3 class="titre-m">Pour une réclamation</h3>
+      <p>Écris à <a class="lien garanties-mail" href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a> dans les 7 jours, avec ton justificatif. On te répond sous 24 h.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--papier garanties-donnees">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Tes données restent dans l’Union européenne.</h2>
+      <p class="chapo">Elles sont hébergées chez Supabase, sur des serveurs situés dans l’UE.</p>
+      <p><a class="lien" href="/confidentialite.html">Lire la politique de confidentialité</a></p>
+    </div>
+    <dl class="faits">
+      <div><dt>Ton numéro de carte<small>Le paiement passe par Stripe. Depoz ne voit jamais ton numéro de carte.</small></dt><dd>Jamais vu</dd></div>
+      <div><dt>Les photos de tes demandes<small>Privées, puis supprimées 90 jours après la demande.</small></dt><dd>90 jours</dd></div>
+      <div><dt>La pièce d’identité des Depozeurs<small>Supprimée dès que l’équipe Depoz a contrôlé le dossier.</small></dt><dd>Après contrôle</dd></div>
+      <div><dt>Ton compte<small>Tu le supprimes depuis l’app, dans Compte, puis Supprimer mon compte. Seules les factures sont conservées 10 ans, comme la loi l’impose. <a class="lien" href="/suppression-compte.html">Supprimer son compte</a></small></dt><dd>Immédiat</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec sec--serre">
+  <div class="wrap suite">
+    <h2 class="titre-l">Depoz est indépendant.</h2>
+    <div class="texte">
+      <p>Depoz n’est ni affilié, ni partenaire, ni sponsorisé, ni approuvé par Vinted ou par les transporteurs cités sur ce site. Une fois tes colis déposés, c’est ta plateforme de vente et le transporteur qui prennent le relais.</p>
+      <p>Le détail complet est dans les <a href="/conditions-vendeurs.html">conditions vendeurs</a>.</p>
+    </div>
+  </div>
+</section>

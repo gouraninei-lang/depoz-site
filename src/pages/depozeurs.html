@@ -1,0 +1,171 @@
+<!-- {"titre": "Devenir Depozeur · Depoz", "description": "Deviens Depozeur : dépose des colis Vinted sur un trajet que tu fais déjà, sans statut ni horaires, contre une participation aux frais de 2,40 € par passage.", "nav": "depozeurs"} -->
+<style>
+  .depozeurs-tete .actions { margin-top: 32px; }
+  .depozeurs-tete .texte { margin-top: 28px; font-size: 16px; }
+  .depozeurs-moyens { margin-top: 12px; }
+  .depozeurs-limite { display: grid; gap: 14px; }
+  .depozeurs-limite .depozeurs-nombre { font-family: var(--titre); font-weight: 800; font-size: clamp(112px, 15vw, 184px); line-height: .82; letter-spacing: -0.06em; color: var(--lime); }
+  .depozeurs-limite .depozeurs-unite { font-family: var(--titre); font-weight: 700; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.15; letter-spacing: -0.025em; color: #fff; max-width: 14em; }
+  .depozeurs-limite p:not([class]) { color: #C3CBE4; }
+  .depozeurs-journees { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(36px, 5vw, 72px); align-items: start; margin-top: clamp(36px, 4vw, 56px); }
+  .depozeurs-journees article > p { margin-top: 10px; color: var(--gris); }
+  .depozeurs-journees .faits { margin-top: 22px; }
+  .depozeurs-journees .faits dd { font-size: 19px; }
+  .depozeurs-total { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-top: 16px; font-weight: 600; }
+  .depozeurs-journees article > .depozeurs-total { color: var(--nuit); }
+  .depozeurs-total strong { font-family: var(--titre); font-weight: 800; font-size: 40px; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .depozeurs-calcul { margin-top: clamp(32px, 4vw, 48px); }
+  @media (max-width: 860px) { .depozeurs-journees { grid-template-columns: 1fr; } }
+</style>
+
+<section class="tete-page depozeurs-tete">
+  <div class="wrap">
+    <h1 class="titre-xl">Tu y vas déjà. Prends des colis au passage.</h1>
+    <p class="chapo">Un vendeur Vinted a des colis prêts à partir, sur ta route. Tu les récupères chez lui, tu les déposes au point relais, et tu reçois une participation aux frais.</p>
+    <div class="actions">
+      <a class="btn" href="#prevenir">Me prévenir de l’ouverture</a>
+      <a class="lien" href="/conditions-depozeurs.html">Lire les conditions Depozeurs</a>
+    </div>
+    <p class="texte">Bientôt sur l’App Store et Google Play, d’abord à Strasbourg et ses alentours. Pour savoir quand tu peux commencer, remplis le <a class="lien" href="#prevenir">formulaire en bas de page</a> et choisis « Devenir Depozeur ».</p>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Le covoiturage, mais pour des colis.</h2>
+      <p class="chapo">Tu fais déjà le trajet pour le travail, les courses ou tes loisirs. Tu prends au passage les colis d’un vendeur et tu les laisses au relais. C’est du cotransportage.</p>
+      <div class="texte">
+        <p>Tu le fais à titre personnel, à l’occasion de tes propres déplacements. Depoz te met en relation avec les vendeurs : ce n’est pas ton employeur, et il ne t’impose rien.</p>
+      </div>
+    </div>
+    <div class="suite suite--large">
+      <div class="suite">
+        <h3 class="titre-m">Qui peut devenir Depozeur</h3>
+        <ul class="puces texte">
+          <li>Toute personne de 18 ans ou plus.</li>
+          <li>Une pièce d’identité et un selfie, envoyés depuis l’app et vérifiés.</li>
+          <li>Aucun SIRET demandé. Pas besoin d’être auto-entrepreneur.</li>
+        </ul>
+      </div>
+      <div class="suite">
+        <h3 class="titre-m">Avec le moyen que tu as</h3>
+        <ul class="transporteurs depozeurs-moyens">
+          <li>À pied</li><li>À vélo</li><li>En scooter</li><li>En voiture</li>
+        </ul>
+        <p class="note">Si tu prends un véhicule, c’est le tien, assuré au minimum en responsabilité civile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec nuit">
+  <div class="wrap duo duo--centre">
+    <div class="suite">
+      <h2 class="titre-l">Tu te connectes quand tu veux.</h2>
+      <p class="chapo">Tu acceptes les demandes qui sont sur ta route et tu laisses passer les autres. Aucun horaire, aucun objectif, aucune exclusivité.</p>
+      <div class="texte">
+        <p>Refuser une demande ou ne pas y répondre n’a aucune conséquence. Tu peux faire une pause d’un mois et reprendre le jour où ça t’arrange.</p>
+      </div>
+    </div>
+    <div class="cadre depozeurs-limite">
+      <p class="depozeurs-nombre">12</p>
+      <p class="depozeurs-unite">dépôts au maximum sur 7 jours glissants.</p>
+      <p>C’est la seule limite de volume, et elle est voulue. Le cotransportage reste occasionnel et lié à tes propres trajets : ce n’est pas un métier, et Depoz n’est pas fait pour en vivre.</p>
+      <p>L’app compte tes dépôts des 7 derniers jours. Un dépôt vieux de plus de 7 jours ne compte plus.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Ce que tu reçois à chaque dépôt.</h2>
+      <p class="chapo">Une participation aux frais de ton déplacement, calculée ligne par ligne.</p>
+      <div class="texte">
+        <p><strong>Ton porte-monnaie Depoz.</strong> Il est crédité après chaque dépôt. Tu vires ton solde vers ton compte bancaire quand tu veux, sans frais, dès 5,00 €.</p>
+        <p>Les pourboires laissés par les vendeurs, de 1 € à 20 €, te reviennent en entier.</p>
+      </div>
+      <p class="note">Ces sommes peuvent être à déclarer aux impôts. Comme la loi l’exige, Depoz transmet chaque année à l’administration fiscale les sommes perçues par ses utilisateurs.</p>
+    </div>
+    <div class="ticket">
+      <div class="ticket-tete">{{LOGO_NUIT}}<span>Ta participation</span></div>
+      <dl class="ticket-lignes">
+        <div><dt>Passage, 1 ou 2 colis</dt><dd>2,40 €</dd></div>
+        <div><dt>Colis en plus<small>par colis, à partir du 3<sup>e</sup></small></dt><dd>+ 0,30 €</dd></div>
+        <div><dt>Point de dépôt éloigné<small>à plus de 1,5 km de l’enlèvement</small></dt><dd>+ 0,80 €</dd></div>
+        <div><dt>Dès la 3<sup>e</sup> demande du jour<small>par demande acceptée dans la journée</small></dt><dd>+ 0,50 €</dd></div>
+        <div><dt>Vendeur absent<small>après 10 minutes d’attente et un appel</small></dt><dd>2,00 €</dd></div>
+        <div><dt>Pourboires</dt><dd>100 %</dd></div>
+      </dl>
+      <p class="ticket-total"><span>Un passage simple</span><strong>2,40 €</strong></p>
+      <div class="ticket-code" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap">
+    <h2 class="titre-l">Deux journées, calculées au centime.</h2>
+    <div class="depozeurs-journees">
+      <article>
+        <h3 class="titre-m">Mardi, en allant au travail</h3>
+        <p>Une demande sur ta route. Trois colis, un relais à deux rues.</p>
+        <dl class="faits">
+          <div><dt>Passage</dt><dd>2,40 €</dd></div>
+          <div><dt>3<sup>e</sup> colis</dt><dd>+ 0,30 €</dd></div>
+        </dl>
+        <p class="depozeurs-total"><span>Ta participation</span><strong>2,70 €</strong></p>
+      </article>
+      <article>
+        <h3 class="titre-m">Samedi, entre les courses et le sport</h3>
+        <p>Trois demandes acceptées dans la journée.</p>
+        <dl class="faits">
+          <div><dt>1<sup>re</sup> demande<small>2 colis, relais proche.</small></dt><dd>2,40 €</dd></div>
+          <div><dt>2<sup>e</sup> demande<small>1 colis, point de dépôt à plus de 1,5 km : 2,40 € + 0,80 €.</small></dt><dd>3,20 €</dd></div>
+          <div><dt>3<sup>e</sup> demande<small>4 colis, et c’est la 3<sup>e</sup> du jour : 2,40 € + 2 × 0,30 € + 0,50 €.</small></dt><dd>3,50 €</dd></div>
+        </dl>
+        <p class="depozeurs-total"><span>Ta participation</span><strong>9,10 €</strong></p>
+      </article>
+    </div>
+    <p class="note depozeurs-calcul">Ce sont des exemples de calcul, pas une promesse : le nombre de demandes dépend des vendeurs sur ton chemin. Les trois dépôts du samedi comptent dans ta limite de 12 sur 7 jours.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo duo--etroit">
+    <div class="suite">
+      <h2 class="titre-l">Un dépôt, de bout en bout.</h2>
+      <p class="chapo">De ta mise en ligne à la photo du reçu, l’app te guide à chaque étape.</p>
+    </div>
+    <ol class="etapes">
+      <li><div><h3>Tu passes en ligne</h3><p>Au moment de partir, tu passes « en ligne » dans l’app et tu reçois les demandes proches de toi. Hors ligne, tu ne reçois rien et ta position n’est plus suivie.</p></div></li>
+      <li><div><h3>Tu acceptes une demande sur ta route</h3><p>Tu vois le nombre de colis, le créneau et la zone. L’adresse précise et le téléphone du vendeur s’affichent une fois la demande acceptée.</p></div></li>
+      <li><div><h3>Tu récupères les colis</h3><p>Le vendeur te les remet en main propre, ou les laisse dans un sac fermé devant sa porte, chez son gardien ou chez un voisin. Tu prends une photo à l’enlèvement. Un colis non conforme ou mal emballé, tu peux le refuser.</p></div></li>
+      <li><div><h3>Tu déposes au bon point</h3><p>L’app t’indique les points de dépôt les plus proches pour chaque transporteur. Si le colis n’a pas d’étiquette imprimée, tu montres le QR code que le vendeur a joint à sa demande. Relais plein ou fermé : tu vas au point le plus proche du même transporteur.</p></div></li>
+      <li><div><h3>Tu photographies le reçu</h3><p>Cette photo confirme le dépôt au vendeur. Ta participation arrive dans ton porte-monnaie.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Ce que tu promets au vendeur.</h2>
+      <p class="chapo">Il te confie ce qu’il a vendu. En acceptant sa demande, tu t’engages à :</p>
+      <ul class="puces texte">
+        <li>prendre une photo à l’enlèvement et une au dépôt ;</li>
+        <li>prendre soin des colis ;</li>
+        <li>les déposer le jour même, avant la date limite indiquée ;</li>
+        <li>respecter le Code de la route.</li>
+      </ul>
+      <div class="texte">
+        <p>Après chaque dépôt, le vendeur peut te laisser un avis. En cas de fraude, de vol ou de comportement dangereux, Depoz peut suspendre ton accès. On t’en informe d’abord et on écoute tes explications.</p>
+      </div>
+    </div>
+    <div class="cadre cadre--lime suite">
+      <h3 class="titre-m">Personne à l’adresse.</h3>
+      <p>Tu attends 10 minutes et tu appelles le vendeur. S’il ne répond pas, tu repars sans les colis et tu reçois quand même 2,00 € pour ton déplacement.</p>
+    </div>
+  </div>
+</section>
