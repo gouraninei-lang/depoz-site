@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devenir Depozeur · Depoz</title>
+<meta name="description" content="Deviens Depozeur : dépose des colis Vinted sur un trajet que tu fais déjà, sans statut ni horaires, contre une participation aux frais de 2,40 € par passage.">
+<link rel="canonical" href="https://depozcolis.fr/depozeurs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Depoz">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Devenir Depozeur · Depoz">
+<meta property="og:description" content="Deviens Depozeur : dépose des colis Vinted sur un trajet que tu fais déjà, sans statut ni horaires, contre une participation aux frais de 2,40 € par passage.">
+<meta property="og:url" content="https://depozcolis.fr/depozeurs.html">
+<meta property="og:image" content="https://depozcolis.fr/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=5">
+</head>
+<body class="page-depozeurs">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Depoz, accueil"><svg viewBox="52 -1490 5519 1908" aria-hidden="true"><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#0B1736"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#0B1736"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#0B1736"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#3B5BFF"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#0B1736"/></svg></a>
+    <nav class="nav" id="menu" aria-label="Menu principal"><a href="/comment-ca-marche.html">Comment ça marche</a><a href="/tarifs.html">Tarifs</a><a href="/depozeurs.html" aria-current="page">Devenir Depozeur</a><a href="/garanties.html">Garanties</a><a href="/histoire.html">L’histoire</a><a href="/support.html">Aide</a></nav>
+    <a class="btn btn--petit" href="/lancement.html">Me prévenir</a>
+    <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span></span></button>
+  </div>
+</header>
+<main id="contenu">
+<style>
+  .depozeurs-tete .actions { margin-top: 32px; }
+  .depozeurs-tete .texte { margin-top: 28px; font-size: 16px; }
+  .depozeurs-moyens { margin-top: 12px; }
+  .depozeurs-limite { display: grid; gap: 14px; }
+  .depozeurs-limite .depozeurs-nombre { font-family: var(--titre); font-weight: 800; font-size: clamp(112px, 15vw, 184px); line-height: .82; letter-spacing: -0.06em; color: var(--lime); }
+  .depozeurs-limite .depozeurs-unite { font-family: var(--titre); font-weight: 700; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.15; letter-spacing: -0.025em; color: #fff; max-width: 14em; }
+  .depozeurs-limite p:not([class]) { color: #C3CBE4; }
+  .depozeurs-journees { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(36px, 5vw, 72px); align-items: start; margin-top: clamp(36px, 4vw, 56px); }
+  .depozeurs-journees article > p { margin-top: 10px; color: var(--gris); }
+  .depozeurs-journees .faits { margin-top: 22px; }
+  .depozeurs-journees .faits dd { font-size: 19px; }
+  .depozeurs-total { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-top: 16px; font-weight: 600; }
+  .depozeurs-journees article > .depozeurs-total { color: var(--nuit); }
+  .depozeurs-total strong { font-family: var(--titre); font-weight: 800; font-size: 40px; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .depozeurs-calcul { margin-top: clamp(32px, 4vw, 48px); }
+  @media (max-width: 860px) { .depozeurs-journees { grid-template-columns: 1fr; } }
+</style>
+
+<section class="tete-page depozeurs-tete">
+  <div class="wrap">
+    <h1 class="titre-xl">Tu y vas déjà. Prends des colis au passage.</h1>
+    <p class="chapo">Un vendeur Vinted a des colis prêts à partir, sur ta route. Tu les récupères chez lui, tu les déposes au point relais, et tu reçois une participation aux frais.</p>
+    <div class="actions">
+      <a class="btn" href="#prevenir">Me prévenir de l’ouverture</a>
+      <a class="lien" href="/conditions-depozeurs.html">Lire les conditions Depozeurs</a>
+    </div>
+    <p class="texte">Bientôt sur l’App Store et Google Play, d’abord à Strasbourg et ses alentours. Pour savoir quand tu peux commencer, remplis le <a class="lien" href="#prevenir">formulaire en bas de page</a> et choisis « Devenir Depozeur ».</p>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Le covoiturage, mais pour des colis.</h2>
+      <p class="chapo">Tu fais déjà le trajet pour le travail, les courses ou tes loisirs. Tu prends au passage les colis d’un vendeur et tu les laisses au relais. C’est du cotransportage.</p>
+      <div class="texte">
+        <p>Tu le fais à titre personnel, à l’occasion de tes propres déplacements. Depoz te met en relation avec les vendeurs : ce n’est pas ton employeur, et il ne t’impose rien.</p>
+      </div>
+    </div>
+    <div class="suite suite--large">
+      <div class="suite">
+        <h3 class="titre-m">Qui peut devenir Depozeur</h3>
+        <ul class="puces texte">
+          <li>Toute personne de 18 ans ou plus.</li>
+          <li>Une pièce d’identité et un selfie, envoyés depuis l’app et vérifiés.</li>
+          <li>Aucun SIRET demandé. Pas besoin d’être auto-entrepreneur.</li>
+        </ul>
+      </div>
+      <div class="suite">
+        <h3 class="titre-m">Avec le moyen que tu as</h3>
+        <ul class="transporteurs depozeurs-moyens">
+          <li>À pied</li><li>À vélo</li><li>En scooter</li><li>En voiture</li>
+        </ul>
+        <p class="note">Si tu prends un véhicule, c’est le tien, assuré au minimum en responsabilité civile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec nuit">
+  <div class="wrap duo duo--centre">
+    <div class="suite">
+      <h2 class="titre-l">Tu te connectes quand tu veux.</h2>
+      <p class="chapo">Tu acceptes les demandes qui sont sur ta route et tu laisses passer les autres. Aucun horaire, aucun objectif, aucune exclusivité.</p>
+      <div class="texte">
+        <p>Refuser une demande ou ne pas y répondre n’a aucune conséquence. Tu peux faire une pause d’un mois et reprendre le jour où ça t’arrange.</p>
+      </div>
+    </div>
+    <div class="cadre depozeurs-limite">
+      <p class="depozeurs-nombre">12</p>
+      <p class="depozeurs-unite">dépôts au maximum sur 7 jours glissants.</p>
+      <p>C’est la seule limite de volume, et elle est voulue. Le cotransportage reste occasionnel et lié à tes propres trajets : ce n’est pas un métier, et Depoz n’est pas fait pour en vivre.</p>
+      <p>L’app compte tes dépôts des 7 derniers jours. Un dépôt vieux de plus de 7 jours ne compte plus.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Ce que tu reçois à chaque dépôt.</h2>
+      <p class="chapo">Une participation aux frais de ton déplacement, calculée ligne par ligne.</p>
+      <div class="texte">
+        <p><strong>Ton porte-monnaie Depoz.</strong> Il est crédité après chaque dépôt. Tu vires ton solde vers ton compte bancaire quand tu veux, sans frais, dès 5,00 €.</p>
+        <p>Les pourboires laissés par les vendeurs, de 1 € à 20 €, te reviennent en entier.</p>
+      </div>
+      <p class="note">Ces sommes peuvent être à déclarer aux impôts. Comme la loi l’exige, Depoz transmet chaque année à l’administration fiscale les sommes perçues par ses utilisateurs.</p>
+    </div>
+    <div class="ticket">
+      <div class="ticket-tete"><svg viewBox="52 -1490 5519 1908" aria-hidden="true"><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#0B1736"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#0B1736"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#0B1736"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#3B5BFF"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#0B1736"/></svg><span>Ta participation</span></div>
+      <dl class="ticket-lignes">
+        <div><dt>Passage, 1 ou 2 colis</dt><dd>2,40 €</dd></div>
+        <div><dt>Colis en plus<small>par colis, à partir du 3<sup>e</sup></small></dt><dd>+ 0,30 €</dd></div>
+        <div><dt>Point de dépôt éloigné<small>à plus de 1,5 km de l’enlèvement</small></dt><dd>+ 0,80 €</dd></div>
+        <div><dt>Dès la 3<sup>e</sup> demande du jour<small>par demande acceptée dans la journée</small></dt><dd>+ 0,50 €</dd></div>
+        <div><dt>Vendeur absent<small>après 10 minutes d’attente et un appel</small></dt><dd>2,00 €</dd></div>
+        <div><dt>Pourboires</dt><dd>100 %</dd></div>
+      </dl>
+      <p class="ticket-total"><span>Un passage simple</span><strong>2,40 €</strong></p>
+      <div class="ticket-code" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap">
+    <h2 class="titre-l">Deux journées, calculées au centime.</h2>
+    <div class="depozeurs-journees">
+      <article>
+        <h3 class="titre-m">Mardi, en allant au travail</h3>
+        <p>Une demande sur ta route. Trois colis, un relais à deux rues.</p>
+        <dl class="faits">
+          <div><dt>Passage</dt><dd>2,40 €</dd></div>
+          <div><dt>3<sup>e</sup> colis</dt><dd>+ 0,30 €</dd></div>
+        </dl>
+        <p class="depozeurs-total"><span>Ta participation</span><strong>2,70 €</strong></p>
+      </article>
+      <article>
+        <h3 class="titre-m">Samedi, entre les courses et le sport</h3>
+        <p>Trois demandes acceptées dans la journée.</p>
+        <dl class="faits">
+          <div><dt>1<sup>re</sup> demande<small>2 colis, relais proche.</small></dt><dd>2,40 €</dd></div>
+          <div><dt>2<sup>e</sup> demande<small>1 colis, point de dépôt à plus de 1,5 km : 2,40 € + 0,80 €.</small></dt><dd>3,20 €</dd></div>
+          <div><dt>3<sup>e</sup> demande<small>4 colis, et c’est la 3<sup>e</sup> du jour : 2,40 € + 2 × 0,30 € + 0,50 €.</small></dt><dd>3,50 €</dd></div>
+        </dl>
+        <p class="depozeurs-total"><span>Ta participation</span><strong>9,10 €</strong></p>
+      </article>
+    </div>
+    <p class="note depozeurs-calcul">Ce sont des exemples de calcul, pas une promesse : le nombre de demandes dépend des vendeurs sur ton chemin. Les trois dépôts du samedi comptent dans ta limite de 12 sur 7 jours.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap duo duo--etroit">
+    <div class="suite">
+      <h2 class="titre-l">Un dépôt, de bout en bout.</h2>
+      <p class="chapo">De ta mise en ligne à la photo du reçu, l’app te guide à chaque étape.</p>
+    </div>
+    <ol class="etapes">
+      <li><div><h3>Tu passes en ligne</h3><p>Au moment de partir, tu passes « en ligne » dans l’app et tu reçois les demandes proches de toi. Hors ligne, tu ne reçois rien et ta position n’est plus suivie.</p></div></li>
+      <li><div><h3>Tu acceptes une demande sur ta route</h3><p>Tu vois le nombre de colis, le créneau et la zone. L’adresse précise et le téléphone du vendeur s’affichent une fois la demande acceptée.</p></div></li>
+      <li><div><h3>Tu récupères les colis</h3><p>Le vendeur te les remet en main propre, ou les laisse dans un sac fermé devant sa porte, chez son gardien ou chez un voisin. Tu prends une photo à l’enlèvement. Un colis non conforme ou mal emballé, tu peux le refuser.</p></div></li>
+      <li><div><h3>Tu déposes au bon point</h3><p>L’app t’indique les points de dépôt les plus proches pour chaque transporteur. Si le colis n’a pas d’étiquette imprimée, tu montres le QR code que le vendeur a joint à sa demande. Relais plein ou fermé : tu vas au point le plus proche du même transporteur.</p></div></li>
+      <li><div><h3>Tu photographies le reçu</h3><p>Cette photo confirme le dépôt au vendeur. Ta participation arrive dans ton porte-monnaie.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--papier">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Ce que tu promets au vendeur.</h2>
+      <p class="chapo">Il te confie ce qu’il a vendu. En acceptant sa demande, tu t’engages à :</p>
+      <ul class="puces texte">
+        <li>prendre une photo à l’enlèvement et une au dépôt ;</li>
+        <li>prendre soin des colis ;</li>
+        <li>les déposer le jour même, avant la date limite indiquée ;</li>
+        <li>respecter le Code de la route.</li>
+      </ul>
+      <div class="texte">
+        <p>Après chaque dépôt, le vendeur peut te laisser un avis. En cas de fraude, de vol ou de comportement dangereux, Depoz peut suspendre ton accès. On t’en informe d’abord et on écoute tes explications.</p>
+      </div>
+    </div>
+    <div class="cadre cadre--lime suite">
+      <h3 class="titre-m">Personne à l’adresse.</h3>
+      <p>Tu attends 10 minutes et tu appelles le vendeur. S’il ne répond pas, tu repars sans les colis et tu reçois quand même 2,00 € pour ton déplacement.</p>
+    </div>
+  </div>
+</section>
+</main>
+<section class="prevenir" id="prevenir" aria-labelledby="prevenir-titre">
+  <div class="wrap duo duo--centre">
+    <div>
+      <h2 class="titre-l" id="prevenir-titre">Sois prévenu le jour où Depoz ouvre chez toi.</h2>
+      <p class="chapo">On commence par Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail et ton code postal : on t’écrit une seule fois, le jour de l’ouverture.</p>
+    </div>
+    <div class="etiquette">
+  <div class="etiquette-bande"><svg viewBox="52 -1490 5519 1908" aria-hidden="true"><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#0B1736"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#0B1736"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#0B1736"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#3B5BFF"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#0B1736"/></svg><span>Ouverture à Strasbourg</span></div>
+  <form class="etiquette-corps js-liste" novalidate>
+    <div class="champs-2">
+      <div class="champ"><label for="bande-email">Ton e-mail</label><input id="bande-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="prenom@exemple.fr" required></div>
+      <div class="champ"><label for="bande-cp">Code postal</label><input id="bande-cp" name="cp" type="text" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="67000" required></div>
+    </div>
+    <fieldset class="champ"><legend>Tu veux</legend>
+      <div class="choix">
+        <label><input type="radio" name="profil" value="vendeur" checked><span>Faire déposer mes colis</span></label>
+        <label><input type="radio" name="profil" value="depozeur"><span>Devenir Depozeur</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="champ js-colis"><legend>Tes colis par semaine</legend>
+      <div class="choix">
+        <label><input type="radio" name="colis" value="1-2"><span>1 ou 2</span></label>
+        <label><input type="radio" name="colis" value="3-4"><span>3 ou 4</span></label>
+        <label><input type="radio" name="colis" value="5-9"><span>5 à 9</span></label>
+        <label><input type="radio" name="colis" value="10+"><span>10 et plus</span></label>
+      </div>
+    </fieldset>
+    <label class="piege" aria-hidden="true">Site <input name="site" type="text" tabindex="-1" autocomplete="off"></label>
+    <p class="etiquette-erreur" role="alert"></p>
+    <button class="btn" type="submit">Préviens-moi du lancement</button>
+  </form>
+  <div class="etiquette-ok" hidden>
+    <span class="tampon">Inscrit</span>
+    <h3>C’est noté. On t’écrit dès que Depoz ouvre dans le <span class="js-ou"></span>.</h3>
+    <p class="js-voisins"></p>
+    <button class="btn btn--contour js-partager" type="button">Partager Depoz</button>
+  </div>
+  <div class="etiquette-pied">
+    <p>Ton e-mail sert uniquement à te prévenir de l’ouverture. Pour le faire supprimer, écris à contact@depozcolis.fr. <a href="/confidentialite.html">Confidentialité</a></p>
+    <div class="code-barres" aria-hidden="true"></div>
+  </div>
+</div>
+  </div>
+</section>
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied-haut">
+      <div class="pied-marque">
+        <svg viewBox="52 -1490 5519 1908" role="img" aria-label="Depoz"><title>Depoz</title><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg>
+        <p>Tes colis partent aujourd’hui. Pas toi.<br>Bientôt sur l’App Store et Google Play.</p>
+      </div>
+      <div>
+        <h2>Depoz</h2>
+        <ul>
+          <li><a href="/comment-ca-marche.html">Comment ça marche</a></li>
+          <li><a href="/tarifs.html">Tarifs</a></li>
+          <li><a href="/garanties.html">Garanties</a></li>
+          <li><a href="/depozeurs.html">Devenir Depozeur</a></li>
+          <li><a href="/histoire.html">L’histoire</a></li>
+          <li><a href="/lancement.html">Me prévenir du lancement</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Aide</h2>
+        <ul>
+          <li><a href="/support.html">Questions fréquentes</a></li>
+          <li><a href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a></li>
+          <li><a href="/suppression-compte.html">Supprimer mon compte</a></li>
+          <li><a href="https://www.tiktok.com/@depoz.fr" rel="noopener">TikTok @depoz.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Informations légales</h2>
+        <ul>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/conditions-vendeurs.html">Conditions vendeurs</a></li>
+          <li><a href="/conditions-depozeurs.html">Conditions Depozeurs</a></li>
+          <li><a href="/confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied-bas">
+      <p>© 2026 Depoz. Ilias Gouranine, entrepreneur individuel, Eckbolsheim (67). SIREN 133 348 748.</p>
+      <p>Depoz est un service indépendant. Vinted, Vinted Go, Mondial Relay, Relais Colis, Chronopost, Colissimo, UPS et DHL sont des marques de leurs titulaires respectifs. Depoz n’est ni affilié, ni partenaire, ni approuvé par Vinted ou par ces transporteurs.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/site.js?v=5" defer></script>
+</body>
+</html>

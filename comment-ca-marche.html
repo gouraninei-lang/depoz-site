@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Comment ça marche · Depoz</title>
+<meta name="description" content="De la vente au reçu de dépôt : préparer tes colis, réserver un passage, les remettre au Depozeur, suivre les statuts et recevoir la photo du reçu.">
+<link rel="canonical" href="https://depozcolis.fr/comment-ca-marche.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Depoz">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Comment ça marche · Depoz">
+<meta property="og:description" content="De la vente au reçu de dépôt : préparer tes colis, réserver un passage, les remettre au Depozeur, suivre les statuts et recevoir la photo du reçu.">
+<meta property="og:url" content="https://depozcolis.fr/comment-ca-marche.html">
+<meta property="og:image" content="https://depozcolis.fr/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=5">
+</head>
+<body class="page-comment-ca-marche">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Depoz, accueil"><svg viewBox="52 -1490 5519 1908" aria-hidden="true"><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#0B1736"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#0B1736"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#0B1736"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#3B5BFF"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#0B1736"/></svg></a>
+    <nav class="nav" id="menu" aria-label="Menu principal"><a href="/comment-ca-marche.html" aria-current="page">Comment ça marche</a><a href="/tarifs.html">Tarifs</a><a href="/depozeurs.html">Devenir Depozeur</a><a href="/garanties.html">Garanties</a><a href="/histoire.html">L’histoire</a><a href="/support.html">Aide</a></nav>
+    <a class="btn btn--petit" href="/lancement.html">Me prévenir</a>
+    <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span></span></button>
+  </div>
+</header>
+<main id="contenu">
+<style>
+  .comment-ca-marche-plan { margin-top: clamp(40px, 5vw, 64px); }
+  .comment-ca-marche-plan ol { counter-reset: plan; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 20px; }
+  .comment-ca-marche-plan li { counter-increment: plan; border-top: 1.5px solid var(--nuit); padding-top: 14px; }
+  .comment-ca-marche-plan a { display: block; text-decoration: none; font-weight: 600; line-height: 1.3; }
+  .comment-ca-marche-plan a::before { content: counter(plan); display: block; margin-bottom: 6px; font-family: var(--titre); font-weight: 800; font-size: 28px; letter-spacing: -0.03em; line-height: 1; color: var(--cobalt); }
+  .comment-ca-marche-plan a:hover { color: var(--cobalt); }
+  @media (max-width: 760px) {
+    .comment-ca-marche-plan ol { grid-template-columns: 1fr; }
+    .comment-ca-marche-plan li { display: block; border-top: 1px solid var(--bord); padding: 12px 0; }
+    .comment-ca-marche-plan li:first-child { border-top: 1.5px solid var(--nuit); }
+    .comment-ca-marche-plan a { display: flex; align-items: baseline; gap: 16px; }
+    .comment-ca-marche-plan a::before { margin: 0; font-size: 22px; width: 18px; }
+  }
+
+  .comment-ca-marche-remise { border-top: 1.5px solid var(--nuit); }
+  .comment-ca-marche-remise > div { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 10px 48px; padding: 30px 0; border-bottom: 1px solid var(--bord); }
+  .comment-ca-marche-remise dt { font-family: var(--titre); font-weight: 800; font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.035em; line-height: 1.05; }
+  .comment-ca-marche-remise dd { color: var(--gris); max-width: 52ch; }
+  @media (max-width: 760px) { .comment-ca-marche-remise > div { grid-template-columns: 1fr; padding: 24px 0; } }
+
+  .comment-ca-marche-statuts { display: grid; gap: 0; border-top: 1.5px solid var(--nuit); }
+  .comment-ca-marche-statuts li { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 4px 16px; padding: 16px 0; border-bottom: 1px solid var(--bord); }
+  .comment-ca-marche-statuts li::before { content: ""; grid-row: 1; width: 12px; height: 12px; margin-top: 0.42em; border-radius: 50%; background: #F59E0B; }
+  .comment-ca-marche-statuts li:nth-child(2)::before { background: var(--cobalt); }
+  .comment-ca-marche-statuts li:nth-child(3)::before { background: #7C3AED; }
+  .comment-ca-marche-statuts li:nth-child(4)::before { background: #1E9E5C; }
+  .comment-ca-marche-statuts b { font-weight: 600; font-size: 18px; }
+  .comment-ca-marche-statuts span { grid-column: 2; color: var(--gris); }
+
+  .comment-ca-marche-tel .tel-etat { background: #E0E6FF; color: var(--cobalt-fonce); }
+  .comment-ca-marche-tel .tel-etat i { background: var(--cobalt); }
+  .comment-ca-marche-tel .tel-fil li:nth-child(1)::before { background: #F59E0B; }
+  .comment-ca-marche-tel .tel-fil li:nth-child(2)::before { background: var(--cobalt); box-shadow: 0 0 0 4px rgba(59,91,255,.2); }
+  .comment-ca-marche-tel .tel-fil li.a-venir::before, .comment-ca-marche-tel .tel-fil li.a-venir:last-child::before { background: #fff; box-shadow: inset 0 0 0 1.5px #C5CBDC; }
+  .comment-ca-marche-tel .tel-fil li.a-venir b { color: var(--sous); font-weight: 500; }
+  .comment-ca-marche-tel .tel-carte-plan { margin: 12px 14px 0; height: 112px; border-radius: 18px; background: #E9ECF5; position: relative; overflow: hidden; }
+  .comment-ca-marche-tel .tel-carte-plan::before { content: ""; position: absolute; left: -10%; right: -10%; top: 46%; height: 14px; background: #fff; transform: rotate(-8deg); }
+  .comment-ca-marche-tel .tel-carte-plan::after { content: ""; position: absolute; left: 58%; top: -10%; bottom: -10%; width: 12px; background: #fff; transform: rotate(12deg); }
+  .comment-ca-marche-tel .tel-point { position: absolute; z-index: 1; width: 14px; height: 14px; border-radius: 50%; border: 3px solid #fff; }
+  .comment-ca-marche-tel .tel-point--toi { left: 70%; top: 22%; background: var(--nuit); }
+  .comment-ca-marche-tel .tel-point--lui { left: 26%; top: 52%; background: var(--cobalt); box-shadow: 0 0 0 6px rgba(59,91,255,.22); }
+
+  .comment-ca-marche-cas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(32px, 5vw, 72px); }
+  .comment-ca-marche-cas > div { padding: 26px 0 30px; border-top: 1px solid var(--bord); }
+  .comment-ca-marche-cas > div:nth-child(-n+2) { border-top: 1.5px solid var(--nuit); }
+  .comment-ca-marche-cas p { margin-top: 10px; color: var(--gris); max-width: 46ch; }
+  .comment-ca-marche-cas .lien { display: inline-block; margin-top: 10px; }
+  @media (max-width: 760px) {
+    .comment-ca-marche-cas { grid-template-columns: 1fr; }
+    .comment-ca-marche-cas > div:nth-child(2) { border-top: 1px solid var(--bord); }
+  }
+
+  .comment-ca-marche-interdits { padding: clamp(24px, 3vw, 36px); border-radius: 20px; background: #fff; }
+  .comment-ca-marche-interdits .puces { margin-top: 18px; color: var(--gris); }
+  .comment-ca-marche-interdits .puces li::before { background: var(--nuit); }
+  .comment-ca-marche-interdits .note { margin-top: 18px; }
+</style>
+
+<section class="tete-page">
+  <div class="wrap">
+    <h1 class="titre-xl">De la vente au reçu de dépôt.</h1>
+    <p class="chapo">Tu prépares tes colis et tu réserves un passage. Un Depozeur vérifié vient les chercher, les dépose au point relais ou au casier, et tu reçois la photo du reçu.</p>
+    <nav class="comment-ca-marche-plan" aria-label="Les étapes d’un passage">
+      <ol>
+        <li><a href="#preparer">Préparer tes colis</a></li>
+        <li><a href="#reserver">Réserver un passage</a></li>
+        <li><a href="#remettre">Remettre tes colis</a></li>
+        <li><a href="#suivre">Suivre le passage</a></li>
+        <li><a href="#deposer">Recevoir la photo du reçu</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="sec sec--serre" id="preparer" aria-labelledby="preparer-titre">
+  <div class="wrap duo duo--centre">
+    <div class="suite">
+      <h2 class="titre-l" id="preparer-titre">Des colis prêts à partir.</h2>
+      <p class="chapo">Avant de réserver, chaque colis est emballé, bien fermé et étiqueté.</p>
+      <div class="texte">
+        <p><strong>Pas d’imprimante ?</strong> Fais une capture d’écran du QR code de dépôt dans l’app Vinted et ajoute-la à ta demande. Ton Depozeur le montre au relais.</p>
+        <p>Un colis mal emballé, ouvert ou sans étiquette ni QR code peut être refusé par le Depozeur.</p>
+      </div>
+    </div>
+    <div class="vitrine vitrine--petite" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="sec sec--papier" id="reserver" aria-labelledby="reserver-titre">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l" id="reserver-titre">Tu réserves dans l’app.</h2>
+      <p class="chapo">Tu indiques combien de colis, pour quel transporteur, et quand tu veux le passage. Tu paies à la réservation, par carte.</p>
+      <div class="texte">
+        <p>Si ta vente a une date limite de dépôt, indique-la : ces demandes sont traitées en priorité.</p>
+        <p>Les Depozeurs en ligne près de chez toi voient ton prénom, ta zone, le nombre de colis et le créneau. Seul celui qui accepte ta demande voit ton adresse précise et ton numéro.</p>
+      </div>
+    </div>
+    <dl class="faits">
+      <div><dt>Le nombre de colis<small>Le même prix pour 1 ou 2 colis, puis 0,50 € par colis à partir du 3<sup>e</sup>.</small></dt><dd>dès 3,49 €</dd></div>
+      <div><dt>Le transporteur<small>Celui de ton étiquette. L’app indique au Depozeur le bon point de dépôt.</small></dt><dd>7 au choix</dd></div>
+      <div><dt>Dès que possible<small>Le passage a lieu dès que possible, dans la journée.</small></dt><dd>Aujourd’hui</dd></div>
+      <div><dt>À l’heure choisie<small>Tu choisis un créneau d’une heure.</small></dt><dd>8 h à 21 h</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="remettre" aria-labelledby="remettre-titre">
+  <div class="wrap suite--large">
+    <div class="suite">
+      <h2 class="titre-l" id="remettre-titre">Remets tes colis comme ça t’arrange.</h2>
+      <p class="chapo">Trois façons de faire, au choix. Dans tous les cas, le Depozeur prend une photo à l’enlèvement.</p>
+    </div>
+    <dl class="comment-ca-marche-remise">
+      <div><dt>« Je serai là »</dt><dd>Tu ouvres, tu donnes tes colis au Depozeur en main propre, c’est fait.</dd></div>
+      <div><dt>Devant ta porte</dt><dd>Tu laisses tes colis dans un sac fermé devant ta porte. Tu n’as pas besoin d’être chez toi. La garantie colis démarre à la photo d’enlèvement.</dd></div>
+      <div><dt>Chez le gardien ou un voisin</dt><dd>Tu désignes la personne qui garde tes colis, et le Depozeur passe les récupérer chez elle.</dd></div>
+    </dl>
+    <p class="note">Si le sac laissé devant ta porte ou chez le gardien est introuvable, le passage reste dû, comme en cas d’absence.</p>
+  </div>
+</section>
+
+<section class="sec sec--papier" id="suivre" aria-labelledby="suivre-titre">
+  <div class="wrap duo duo--centre">
+    <div class="suite">
+      <h2 class="titre-l" id="suivre-titre">Tu suis ton passage en direct.</h2>
+      <p class="chapo">Dans l’app, ta demande passe par quatre statuts, toujours dans cet ordre.</p>
+      <ol class="comment-ca-marche-statuts">
+        <li><b>Recherche d’un Depozeur</b><span>Ta demande attend qu’un Depozeur l’accepte. Tu peux encore l’annuler sans frais.</span></li>
+        <li><b>Depozeur en route</b><span>Un Depozeur a accepté. Il voit ton adresse et ton numéro, et toi, tu le vois arriver.</span></li>
+        <li><b>Colis récupérés</b><span>Il a tes colis et a pris la photo d’enlèvement.</span></li>
+        <li><b>Déposé</b><span>Tes colis sont au relais ou au casier. La photo du reçu est dans ton historique.</span></li>
+      </ol>
+    </div>
+    <div class="tel-zone comment-ca-marche-tel" aria-hidden="true">
+      <div class="tel">
+        <div class="tel-ecran">
+          <div class="tel-barre"><span>17:56</span><span>Depoz</span></div>
+          <p class="tel-titre">Ton passage</p>
+          <p class="tel-sous">3 colis · Vinted Go</p>
+          <div class="tel-carte">
+            <span class="tel-etat"><i></i>Depozeur en route</span>
+            <ul class="tel-fil">
+              <li><b>Recherche d’un Depozeur</b><time>17:48</time></li>
+              <li><b>Depozeur en route</b><time>17:52</time></li>
+              <li class="a-venir"><b>Colis récupérés</b></li>
+              <li class="a-venir"><b>Déposé</b></li>
+            </ul>
+          </div>
+          <div class="tel-carte-plan"><span class="tel-point tel-point--lui"></span><span class="tel-point tel-point--toi"></span></div>
+          <div class="tel-recu">
+            <div class="vignette" style="height:44px;border-radius:50%;width:44px;box-shadow:none;background:#E0EAFF"></div>
+            <div><b>Ton Depozeur</b><span>Identité vérifiée</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec nuit" id="deposer" aria-labelledby="deposer-titre">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l" id="deposer-titre">Deux photos, une à chaque bout.</h2>
+      <p class="chapo">La première est prise à l’enlèvement. La seconde au point de dépôt : c’est la photo du reçu, la preuve que tes colis sont partis.</p>
+      <div class="texte">
+        <p>Entre ces deux photos, chaque colis est couvert en cas de perte, de vol ou de dommage, dans la limite de son prix de vente et jusqu’à 100 €. Après le dépôt, la responsabilité relève du transporteur et de ta plateforme de vente.</p>
+      </div>
+      <p><a class="lien" href="/garanties.html">Ce que couvrent les garanties</a></p>
+    </div>
+    <dl class="faits">
+      <div><dt>Photo d’enlèvement<small>Prise par le Depozeur quand il récupère tes colis.</small></dt><dd>Départ</dd></div>
+      <div><dt>Photo du reçu<small>Prise au bureau de poste, au relais commerçant ou au casier, une fois tes colis déposés.</small></dt><dd>Arrivée</dd></div>
+      <div><dt>Conservation<small>Les photos sont privées. Elles sont supprimées 90 jours après la demande.</small></dt><dd>90 jours</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="cas-titre">
+  <div class="wrap suite--large">
+    <h2 class="titre-l" id="cas-titre">Quand ça ne se passe pas comme prévu.</h2>
+    <div class="comment-ca-marche-cas">
+      <div>
+        <h3 class="titre-m">Le relais est plein ou fermé</h3>
+        <p>Ton Depozeur dépose tes colis au point le plus proche du même transporteur. Tu reçois la photo du reçu, comme pour un dépôt normal.</p>
+      </div>
+      <div>
+        <h3 class="titre-m">Tu n’es pas là</h3>
+        <p>Le Depozeur attend 10 minutes et t’appelle. Sans réponse de ta part, il repart sans tes colis et le passage reste dû.</p>
+      </div>
+      <div>
+        <h3 class="titre-m">Tu veux annuler</h3>
+        <p>L’annulation est gratuite tant qu’aucun Depozeur n’a accepté ta demande. Tu es alors remboursé tout de suite sur ton crédit Depoz.</p>
+      </div>
+      <div>
+        <h3 class="titre-m">Tes colis ne sont pas déposés à temps</h3>
+        <p>Une heure après la fin de ton créneau, ou à 22 h pour un passage « dès que possible », tu obtiens depuis l’app le remboursement du passage. Tes colis sont quand même déposés au plus vite.</p>
+        <a class="lien" href="/garanties.html">La garantie de dépôt</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--papier" aria-labelledby="transporteurs-titre">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l" id="transporteurs-titre">Sept transporteurs pris en charge.</h2>
+      <ul class="transporteurs">
+        <li>Mondial Relay</li><li>Vinted Go</li><li>Relais Colis</li><li>Chronopost</li><li>Colissimo</li><li>UPS</li><li>DHL</li>
+      </ul>
+      <p class="texte">Pensé pour Vinted, Depoz dépose aussi les colis vendus sur d’autres plateformes, du moment qu’ils partent avec l’un de ces transporteurs.</p>
+    </div>
+    <div class="comment-ca-marche-interdits">
+      <h3 class="titre-m">Ce que le Depozeur ne prend pas</h3>
+      <ul class="puces">
+        <li>Les objets illégaux, dangereux ou inflammables.</li>
+        <li>Les animaux.</li>
+        <li>Les denrées périssables.</li>
+        <li>Les espèces.</li>
+        <li>Les objets de plus de 100 € par colis, sauf accord écrit de notre part avant le passage.</li>
+      </ul>
+      <p class="note">Pour un colis de plus de 100 €, écris-nous avant de réserver : <a class="lien" href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="questions-titre">
+  <div class="wrap duo duo--etroit">
+    <div class="suite">
+      <h2 class="titre-l" id="questions-titre">Questions sur le déroulé.</h2>
+      <p class="texte">Le prix de chaque passage est détaillé sur la page des tarifs, et ce qui est couvert, sur celle des garanties.</p>
+      <div class="actions">
+        <a class="btn btn--nuit" href="/tarifs.html">Voir les tarifs</a>
+        <a class="btn btn--contour" href="/garanties.html">Lire les garanties</a>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Qui est le Depozeur qui passe chez moi ?</summary>
+        <p>Un particulier de 18 ans ou plus, vérifié par sa pièce d’identité et un selfie. Il dépose tes colis sur un trajet qu’il fait déjà. Après le dépôt, tu peux lui laisser un avis.</p>
+      </details>
+      <details>
+        <summary>Ma vente a une date limite de dépôt. Comment faire ?</summary>
+        <p>Indique-la en réservant : ces demandes sont traitées en priorité. Réserve au moins 24 h avant cette date. Sinon, Depoz ne peut pas être tenu responsable si la vente est annulée.</p>
+      </details>
+      <details>
+        <summary>Est-ce que je peux suivre le Depozeur jusqu’au relais ?</summary>
+        <p>Oui. Le suivi est en direct dans l’app, de l’acceptation de ta demande jusqu’au statut « Déposé ».</p>
+      </details>
+      <details>
+        <summary>Quand est-ce que je pourrai réserver ?</summary>
+        <p>L’app arrive bientôt sur l’App Store et Google Play. On ouvre d’abord à Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail en bas de cette page pour être prévenu.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+<section class="prevenir" id="prevenir" aria-labelledby="prevenir-titre">
+  <div class="wrap duo duo--centre">
+    <div>
+      <h2 class="titre-l" id="prevenir-titre">Sois prévenu le jour où Depoz ouvre chez toi.</h2>
+      <p class="chapo">On commence par Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail et ton code postal : on t’écrit une seule fois, le jour de l’ouverture.</p>
+    </div>
+    <div class="etiquette">
+  <div class="etiquette-bande"><svg viewBox="52 -1490 5519 1908" aria-hidden="true"><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#0B1736"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#0B1736"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#0B1736"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#3B5BFF"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#0B1736"/></svg><span>Ouverture à Strasbourg</span></div>
+  <form class="etiquette-corps js-liste" novalidate>
+    <div class="champs-2">
+      <div class="champ"><label for="bande-email">Ton e-mail</label><input id="bande-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="prenom@exemple.fr" required></div>
+      <div class="champ"><label for="bande-cp">Code postal</label><input id="bande-cp" name="cp" type="text" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="67000" required></div>
+    </div>
+    <fieldset class="champ"><legend>Tu veux</legend>
+      <div class="choix">
+        <label><input type="radio" name="profil" value="vendeur" checked><span>Faire déposer mes colis</span></label>
+        <label><input type="radio" name="profil" value="depozeur"><span>Devenir Depozeur</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="champ js-colis"><legend>Tes colis par semaine</legend>
+      <div class="choix">
+        <label><input type="radio" name="colis" value="1-2"><span>1 ou 2</span></label>
+        <label><input type="radio" name="colis" value="3-4"><span>3 ou 4</span></label>
+        <label><input type="radio" name="colis" value="5-9"><span>5 à 9</span></label>
+        <label><input type="radio" name="colis" value="10+"><span>10 et plus</span></label>
+      </div>
+    </fieldset>
+    <label class="piege" aria-hidden="true">Site <input name="site" type="text" tabindex="-1" autocomplete="off"></label>
+    <p class="etiquette-erreur" role="alert"></p>
+    <button class="btn" type="submit">Préviens-moi du lancement</button>
+  </form>
+  <div class="etiquette-ok" hidden>
+    <span class="tampon">Inscrit</span>
+    <h3>C’est noté. On t’écrit dès que Depoz ouvre dans le <span class="js-ou"></span>.</h3>
+    <p class="js-voisins"></p>
+    <button class="btn btn--contour js-partager" type="button">Partager Depoz</button>
+  </div>
+  <div class="etiquette-pied">
+    <p>Ton e-mail sert uniquement à te prévenir de l’ouverture. Pour le faire supprimer, écris à contact@depozcolis.fr. <a href="/confidentialite.html">Confidentialité</a></p>
+    <div class="code-barres" aria-hidden="true"></div>
+  </div>
+</div>
+  </div>
+</section>
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied-haut">
+      <div class="pied-marque">
+        <svg viewBox="52 -1490 5519 1908" role="img" aria-label="Depoz"><title>Depoz</title><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg>
+        <p>Tes colis partent aujourd’hui. Pas toi.<br>Bientôt sur l’App Store et Google Play.</p>
+      </div>
+      <div>
+        <h2>Depoz</h2>
+        <ul>
+          <li><a href="/comment-ca-marche.html">Comment ça marche</a></li>
+          <li><a href="/tarifs.html">Tarifs</a></li>
+          <li><a href="/garanties.html">Garanties</a></li>
+          <li><a href="/depozeurs.html">Devenir Depozeur</a></li>
+          <li><a href="/histoire.html">L’histoire</a></li>
+          <li><a href="/lancement.html">Me prévenir du lancement</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Aide</h2>
+        <ul>
+          <li><a href="/support.html">Questions fréquentes</a></li>
+          <li><a href="mailto:contact@depozcolis.fr">contact@depozcolis.fr</a></li>
+          <li><a href="/suppression-compte.html">Supprimer mon compte</a></li>
+          <li><a href="https://www.tiktok.com/@depoz.fr" rel="noopener">TikTok @depoz.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Informations légales</h2>
+        <ul>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/conditions-vendeurs.html">Conditions vendeurs</a></li>
+          <li><a href="/conditions-depozeurs.html">Conditions Depozeurs</a></li>
+          <li><a href="/confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied-bas">
+      <p>© 2026 Depoz. Ilias Gouranine, entrepreneur individuel, Eckbolsheim (67). SIREN 133 348 748.</p>
+      <p>Depoz est un service indépendant. Vinted, Vinted Go, Mondial Relay, Relais Colis, Chronopost, Colissimo, UPS et DHL sont des marques de leurs titulaires respectifs. Depoz n’est ni affilié, ni partenaire, ni approuvé par Vinted ou par ces transporteurs.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/site.js?v=5" defer></script>
+</body>
+</html>
