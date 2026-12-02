@@ -133,6 +133,40 @@
     }, { passive: true });
   }
 
+
+  /* ---------- 3D : petites scènes d'illustration ---------- */
+  $$('.scene3d').forEach(function (zone) {
+    var cam = el('cam', zone), m = el('monde', cam), type = zone.getAttribute('data-scene');
+    var sol = el('sol-carre', m);
+    if (type === 'entree') {
+      sol.style.cssText = 'left:-300px;top:-200px;width:600px;height:400px';
+      var mur = boite(m, { x: -260, y: -200, w: 520, d: 26, h: 300, cls: 'mur' });
+      var porte = el('porte', mur.faces.sud); porte.style.left = '58%'; porte.style.width = '24%';
+      el('numero', mur.faces.sud);
+      var o = el('ombre', m); o.style.cssText = 'left:-230px;top:-150px;width:330px;height:250px';
+      var a = colis(m, 150, 110, 96); pose(a, -200, -150, 0, -6);
+      var b = colis(m, 112, 84, 70); pose(b, -180, -138, 96, 9);
+      var c = colis(m, 96, 70, 62); pose(c, -20, -120, 0, 14);
+      var d = colis(m, 70, 54, 46); pose(d, -150, -40, 0, -18);
+    } else if (type === 'consigne') {
+      sol.style.cssText = 'left:-260px;top:-180px;width:520px;height:380px';
+      var cons = boite(m, { x: -210, y: -170, w: 320, d: 96, h: 270, cls: 'consigne' });
+      var g = el('casiers', cons.faces.sud), bat;
+      for (var i = 0; i < 12; i++) { var cc = doc.createElement('i'); if (i === 6) { cc.className = 'cible'; bat = el('battant', cc); } g.appendChild(cc); }
+      bat.style.transform = 'rotateY(-110deg)';
+      var t2 = el('temoin', cons.faces.sud); t2.style.cssText = 'left:46.5%;top:2.5%;width:7%;aspect-ratio:1;opacity:1;box-shadow:0 0 18px 6px rgba(198,243,107,.5)';
+      var o2 = el('ombre', m); o2.style.cssText = 'left:90px;top:-40px;width:180px;height:140px';
+      var p1 = colis(m, 96, 70, 60); pose(p1, 120, -10, 0, 12);
+      var p2 = colis(m, 70, 52, 44); pose(p2, 132, -2, 60, -8);
+    }
+    var cadrer = function () {
+      var s = borne(zone.clientWidth / 640, 0.5, 1);
+      m.style.transform = 'translate3d(0,' + (zone.clientHeight * 0.06) + 'px,0) scale(' + s + ') rotateX(60deg) rotateZ(-30deg)';
+    };
+    cadrer();
+    window.addEventListener('resize', cadrer);
+  });
+
   /* ---------- 3D : le trajet d'un colis ---------- */
   var trajet = $('.trajet');
   if (trajet) {

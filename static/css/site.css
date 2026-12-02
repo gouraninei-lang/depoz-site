@@ -380,3 +380,30 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 
 /* Petit colis 3D d'illustration (une seule .vitrine par page) */
 .vitrine--petite { height: clamp(240px, 30vw, 380px); }
+
+/* ---------- Scènes 3D d'illustration (remplacent les photos) ---------- */
+.scene3d { position: relative; height: clamp(300px, 34vw, 440px); }
+@media (max-width: 860px) { .scene3d { height: 300px; margin: 0 calc(-1 * var(--gout)); } }
+.sol-carre { position: absolute; background: #E4E8F2; border-radius: 18px; }
+.nuit .sol-carre { background: #16244F; }
+
+/* Deux clichés : la preuve de l'enlèvement et du dépôt */
+.cliches { position: relative; height: clamp(320px, 34vw, 430px); }
+.cliche { position: absolute; width: 54%; padding: 12px 12px 0; background: #fff; border-radius: 6px; box-shadow: 0 1px 0 rgba(11,23,54,.06), 0 26px 50px -26px rgba(11,23,54,.4); }
+.cliche--un { left: 0; top: 0; transform: rotate(-5deg); }
+.cliche--deux { right: 0; bottom: 0; transform: rotate(4deg); }
+.cliche-image { position: relative; aspect-ratio: 1 / 0.86; border-radius: 3px; overflow: hidden; }
+.cliche figcaption { white-space: nowrap; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 4px 14px; font-size: 14px; }
+.cliche figcaption b { font-weight: 600; }
+.cliche figcaption span { color: var(--sous); font-variant-numeric: tabular-nums; }
+.cliche-colis { background: linear-gradient(to bottom, #1B2A57 0 62%, #2A3A6B 62% 100%); }
+.cliche-colis::before { content: ""; position: absolute; left: 14%; top: 0; width: 26%; height: 62%; background: var(--cobalt); border-radius: 0 0 4px 4px; }
+.cliche-colis::after { content: ""; position: absolute; left: 34%; top: 33%; width: 4%; aspect-ratio: 1; border-radius: 50%; background: var(--lime); }
+.carton { position: absolute; left: 46%; bottom: 14%; width: 40%; height: 40%; background: var(--kraft); border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(120,82,38,.15); }
+.carton::before { content: ""; position: absolute; left: -2%; right: -2%; top: -16%; height: 16%; background: var(--kraft-4); clip-path: polygon(6% 0, 94% 0, 100% 100%, 0 100%); }
+.carton::after { content: ""; position: absolute; left: 44%; width: 14%; top: -16%; height: 50%; background: rgba(120,82,38,.28); }
+.cliche-recu { background: #E7EAF2; display: grid; place-items: center; }
+.recu { position: relative; width: 46%; height: 78%; background: #fff; box-shadow: 0 10px 20px -12px rgba(11,23,54,.35); }
+.recu::before { content: ""; position: absolute; left: 12%; right: 12%; top: 10%; height: 46%; background: repeating-linear-gradient(0deg, #8E9AC0 0 2px, transparent 2px 11px); }
+.recu::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: 10%; height: 18%; background: repeating-linear-gradient(90deg, var(--nuit) 0 2px, transparent 2px 4px, var(--nuit) 4px 7px, transparent 7px 9px, var(--nuit) 9px 10px, transparent 10px 13px); }
+@media (max-width: 860px) { .cliches { height: 400px; max-width: 440px; margin: 0 auto; width: 100%; } .cliche { width: 64%; } .cliche figcaption { font-size: 13px; } }
