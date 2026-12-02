@@ -407,3 +407,4 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .recu::before { content: ""; position: absolute; left: 12%; right: 12%; top: 10%; height: 46%; background: repeating-linear-gradient(0deg, #8E9AC0 0 2px, transparent 2px 11px); }
 .recu::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: 10%; height: 18%; background: repeating-linear-gradient(90deg, var(--nuit) 0 2px, transparent 2px 4px, var(--nuit) 4px 7px, transparent 7px 9px, var(--nuit) 9px 10px, transparent 10px 13px); }
 @media (max-width: 860px) { .cliches { height: 400px; max-width: 440px; margin: 0 auto; width: 100%; } .cliche { width: 64%; } .cliche figcaption { font-size: 13px; } }
+.tel-barre svg { height: 18px; width: auto; display: block; }
