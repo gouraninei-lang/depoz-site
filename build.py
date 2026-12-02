@@ -11,7 +11,7 @@ LETTRES = ['M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1
 
 
 def logo(couleur, couleur_o, titre=True):
-    chemins = ''.join(f'<path d="{d}" fill="{couleur_o if i == 3 else couleur}"/>' for i, d in enumerate(LETTRES))
+    chemins = ''.join(f'<path d="{d}" fill="{couleur}"/>' for i, d in enumerate(LETTRES))
     t = '<title>Depoz</title>' if titre else ''
     aria = 'role="img" aria-label="Depoz"' if titre else 'aria-hidden="true"'
     return f'<svg viewBox="52 -1490 5519 1908" {aria}>{t}{chemins}</svg>'
