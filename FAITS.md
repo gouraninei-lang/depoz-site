@@ -22,10 +22,10 @@ Tout chiffre, toute règle écrite sur le site doit venir d'ici (ou de `_legal_s
 - + 0,50 € par colis à partir du 3e.
 - + 1,00 € si le point de dépôt le plus proche du transporteur (bureau de poste, relais commerçant ou casier) est à plus de 1,5 km de l'adresse d'enlèvement.
 - Paiement à la réservation, par carte (Stripe). Depoz ne voit jamais le numéro de carte. Sans abonnement.
-- Carnet de 10 passages : 29,90 € (soit 2,99 € le passage). Carnet Pro de 20 passages : 57,90 € (soit 2,90 € le passage, arrondi). Facultatifs, sans abonnement, sans expiration ; le solde payé est remboursable sur demande.
+- Carnet de 10 passages : 31,90 € (soit 3,19 € le passage). Carnet Pro de 20 passages : 61,90 € (soit 3,10 € le passage, arrondi). Facultatifs, sans abonnement, sans expiration ; le solde payé est remboursable sur demande.
 - Fidélité : après 10 passages payés et déposés, le suivant est à -50 % (1,75 € de moins ; colis en plus et supplément éloigné restent dus).
 - Parrainage : 1 € de crédit pour le parrain et 1 € pour le filleul, quand le premier passage payé du filleul est déposé.
-- Pourboire facultatif après un dépôt (1 € à 20 €), reversé à 100 % au Depozeur.
+- Pourboire facultatif après un dépôt (2, 3 ou 5 €), réglé par carte uniquement, reversé à 100 % au Depozeur. La fidélité ne se cumule pas avec un carnet.
 - TVA non applicable, art. 293 B du CGI.
 - Exemples exacts : 1 colis = 3,49 € ; 2 colis = 3,49 € ; 3 colis = 3,99 € ; 4 colis = 4,49 € ; 5 colis = 4,99 €. Avec point éloigné : + 1,00 €.
 
