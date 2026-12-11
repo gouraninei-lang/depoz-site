@@ -112,6 +112,7 @@
         avant.textContent = n === 1 ? 'Plus qu’' : 'Plus que'; avant.hidden = false;
         nombre.textContent = n === 1 ? 'une' : String(n);
         apres.textContent = n === 1 ? 'place' : 'places';
+        bloc.classList.toggle('fondateur-une', n === 1);
       });
     }).catch(function () {});
   }
@@ -133,10 +134,6 @@
         if (!nom) return;
         /* Tout ce qui vient du serveur passe par textContent. */
         $('.js-invit-titre', invitation).textContent = nom + ' t’invite sur Depoz.';
-        var chapo = $('.js-invit-chapo', invitation), fort = doc.createElement('strong');
-        fort.textContent = codeInvit;
-        chapo.textContent = '1 € offert sur ton premier passage avec le code ';
-        chapo.appendChild(fort); chapo.appendChild(doc.createTextNode('.'));
         $('.js-invit-code', invitation).textContent = codeInvit;
         $$('[data-si="invite"]', invitation).forEach(function (e) { e.hidden = false; });
         $$('[data-si="generique"]', invitation).forEach(function (e) { e.hidden = true; });

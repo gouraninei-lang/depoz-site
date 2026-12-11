@@ -39,6 +39,10 @@
   .invit-haut .titre-l { max-width: 12em; overflow-wrap: anywhere; }
   .invit-haut .chapo strong { color: #fff; font-weight: 600; }
   .invit-sur { margin-bottom: 14px; font-size: 13.5px; font-weight: 600; color: #fff; }
+  .invit-places { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin-top: 18px; padding: 9px 16px 10px; border-radius: 10px; background: var(--lime); color: var(--nuit); font-family: var(--titre); font-weight: 700; font-size: 19px; letter-spacing: -0.02em; line-height: 1.1; }
+  .invit-places strong { font-weight: 800; font-size: 30px; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .fondateur-une .invit-places .js-places-n { margin-left: -4px; }
+  .fondateur-carte [data-si="invite"] .fondateur-places { gap: 8px 10px; }
   .invit-bientot { margin-top: 20px; font-size: 15px; color: #fff; }
   .invit-haut .etiquette { justify-self: end; }
   .invit-coupon { margin-top: clamp(28px, 3vw, 40px); max-width: 400px; padding: 24px 24px 28px; }
@@ -56,8 +60,13 @@
     <div class="invit-tete">
       <p class="invit-sur">Invitation</p>
       <h1 class="titre-l js-invit-titre" id="invit-titre">Tu es invité sur Depoz.</h1>
-      <p class="chapo js-invit-chapo">Tu as vendu sur Vinted. Un Depozeur vérifié passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt.</p>
+      <p class="chapo" data-si="generique">Tu as vendu sur Vinted. Un Depozeur vérifié passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt.</p>
       <p class="invit-bientot" data-si="generique">Bientôt sur l’App Store et Google Play. Laisse ton e-mail : on t’écrit le jour de l’ouverture.</p>
+      <div class="invit-offre" data-si="invite" data-fondateur hidden>
+        <p class="chapo" data-si="ouvert">Fais partie des 50 fondateurs : prix de lancement garanti 12 mois.</p>
+        <p class="invit-places" data-si="ouvert"><span class="js-places-avant" hidden></span><strong class="js-places-n">50</strong><span class="js-places-apres">places</span></p>
+        <p class="chapo" data-si="complet" hidden>Tes colis Vinted déposés au relais à ta place, dès 3,49 €.</p>
+      </div>
       <div class="ticket invit-coupon" data-si="invite" hidden>
         <div class="ticket-tete"><svg class="logo-depoz" viewBox="-598 -2040 6819 3108" aria-hidden="true"><rect x="-598" y="-2040" width="6819" height="3108" rx="760" fill="#3B5BFF"/><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg><span>Ton code d’invitation</span></div>
         <p class="invit-code js-invit-code" translate="no"></p>
@@ -110,14 +119,15 @@
   <div class="fondateur" data-fondateur>
     <div class="fondateur-texte">
       <p class="fondateur-sur">Offre fondateur</p>
-      <h2 class="titre-m" data-si="ouvert">Ton prix de lancement, garanti 12 mois.</h2>
+      <h2 class="titre-m" data-si="ouvert">Une carte numérotée pour les 50 premiers.</h2>
       <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs : leur prix de lancement (3,49 € le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
       <h2 class="titre-m" data-si="complet" hidden>Les 50 places sont prises.</h2>
       <p data-si="complet" hidden>Les Membres fondateurs sont au complet : les 50 cartes numérotées ont trouvé leur vendeur.</p>
     </div>
     <div class="fondateur-carte">
       <div class="fondateur-carte-tete"><svg class="logo-depoz" viewBox="-598 -2040 6819 3108" aria-hidden="true"><rect x="-598" y="-2040" width="6819" height="3108" rx="760" fill="#3B5BFF"/><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg><span>Membre fondateur</span></div>
-      <p class="fondateur-places" data-si="ouvert"><span class="js-places-avant" hidden></span><strong class="js-places-n">50</strong><span class="js-places-apres">places</span></p>
+      <div data-si="generique"><p class="fondateur-places" data-si="ouvert"><span class="js-places-avant" hidden></span><strong class="js-places-n">50</strong><span class="js-places-apres">places</span></p></div>
+      <div data-si="invite" hidden><p class="fondateur-places" data-si="ouvert"><strong>3,49 €</strong><span>le passage</span></p></div>
       <p class="fondateur-places" data-si="complet" hidden><strong>50</strong><span>cartes sur 50 attribuées</span></p>
       <p class="fondateur-num"><span>Carte numérotée</span><span>N° 1 à 50</span></p>
     </div>
@@ -183,6 +193,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=9" defer></script>
+<script src="/js/site.js?v=10" defer></script>
 </body>
 </html>
