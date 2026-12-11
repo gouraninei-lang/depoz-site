@@ -28,7 +28,22 @@
   }
 
   /* ---------- Liste d'attente ---------- */
-  var API = 'https://sxapedtdgbqxurbfisjx.supabase.co/functions/v1/inscription';
+  var SUPABASE = 'https://sxapedtdgbqxurbfisjx.supabase.co';
+  var API = SUPABASE + '/functions/v1/inscription';
+  /* Clé publique Supabase (anon / publishable), la seule qui a le droit d'être ici.
+     Tant qu'elle est vide, le site ne fait aucun appel RPC : le bloc fondateur dit « 50 places »
+     et la page d'invitation reste générique. Ne jamais mettre de clé secrète (service_role). */
+  var CLE_PUBLIQUE = 'sb_publishable_ZKZidTxjiqgyRcyUK7hoog_x8Nbq2SE';
+  function rpc(nom, corps) {
+    if (!CLE_PUBLIQUE || !window.fetch) return Promise.reject(new Error('rpc indisponible'));
+    var appel = fetch(SUPABASE + '/rest/v1/rpc/' + nom, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'apikey': CLE_PUBLIQUE, 'Authorization': 'Bearer ' + CLE_PUBLIQUE },
+      body: JSON.stringify(corps || {})
+    }).then(function (r) { if (!r.ok) throw new Error('rpc ' + r.status); return r.json(); });
+    var delai = new Promise(function (_, non) { setTimeout(function () { non(new Error('rpc trop long')); }, 6000); });
+    return Promise.race([appel, delai]);
+  }
   var source = (function () {
     var src = '';
     try {
@@ -58,7 +73,7 @@
       bouton.disabled = true; bouton.textContent = 'Envoi…';
       fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: mail, code_postal: cp.value, colis: colis, variante: '3,49', source: source, site: $('[name=site]', form).value })
+        body: JSON.stringify({ email: mail, code_postal: cp.value, colis: colis, variante: '3,49', source: form.getAttribute('data-source') || source, site: $('[name=site]', form).value })
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || j.error) throw new Error(j.error || 'Erreur'); return j; }); })
         .then(function (j) {
           var ok = $('.etiquette-ok', form.parentNode), n = +j.voisins || 0;
@@ -79,6 +94,75 @@
       (navigator.clipboard ? navigator.clipboard.writeText(donnees.url) : Promise.reject()).then(function () { b.textContent = 'Lien copié'; }, function () { location.href = 'mailto:?subject=Depoz&body=' + encodeURIComponent(donnees.text + ' ' + donnees.url); });
     });
   });
+
+  /* ---------- Offre fondateur : compteur de places ---------- */
+  var fondateurs = $$('[data-fondateur]');
+  if (fondateurs.length) {
+    rpc('places_fondateur').then(function (j) {
+      var n = j && j.restantes;
+      if (typeof n !== 'number' || n !== Math.floor(n) || n < 0 || n > 50) return;
+      fondateurs.forEach(function (bloc) {
+        if (n === 0) {
+          $$('[data-si="ouvert"]', bloc).forEach(function (e) { e.hidden = true; });
+          $$('[data-si="complet"]', bloc).forEach(function (e) { e.hidden = false; });
+          return;
+        }
+        var avant = $('.js-places-avant', bloc), nombre = $('.js-places-n', bloc), apres = $('.js-places-apres', bloc);
+        if (!avant || !nombre || !apres) return;
+        avant.textContent = n === 1 ? 'Plus qu’' : 'Plus que'; avant.hidden = false;
+        nombre.textContent = n === 1 ? 'une' : String(n);
+        apres.textContent = n === 1 ? 'place' : 'places';
+      });
+    }).catch(function () {});
+  }
+
+  /* ---------- Page d'invitation d'un partenaire (/i/?c=CODE) ---------- */
+  var invitation = $('.invitation');
+  if (invitation) {
+    var codeInvit = '';
+    try { codeInvit = (new URLSearchParams(location.search).get('c') || '').trim().toUpperCase(); } catch (e) {}
+    if (!/^[A-Z0-9]{3,12}$/.test(codeInvit)) codeInvit = '';
+    var formInvit = $('.js-liste', invitation);
+    var finAttente = function () { racine.classList.remove('invit-attente'); };
+    if (codeInvit) {
+      /* Le code suit l'inscription même si le serveur ne répond pas. */
+      if (formInvit) formInvit.setAttribute('data-source', codeInvit);
+      rpc('partenaire_public', { p_code: codeInvit }).then(function (nom) {
+        if (nom === null && formInvit) formInvit.removeAttribute('data-source');
+        nom = typeof nom === 'string' ? nom.replace(/\s+/g, ' ').trim().slice(0, 40) : '';
+        if (!nom) return;
+        /* Tout ce qui vient du serveur passe par textContent. */
+        $('.js-invit-titre', invitation).textContent = nom + ' t’invite sur Depoz.';
+        var chapo = $('.js-invit-chapo', invitation), fort = doc.createElement('strong');
+        fort.textContent = codeInvit;
+        chapo.textContent = '1 € offert sur ton premier passage avec le code ';
+        chapo.appendChild(fort); chapo.appendChild(doc.createTextNode('.'));
+        $('.js-invit-code', invitation).textContent = codeInvit;
+        $$('[data-si="invite"]', invitation).forEach(function (e) { e.hidden = false; });
+        $$('[data-si="generique"]', invitation).forEach(function (e) { e.hidden = true; });
+        doc.title = nom + ' t’invite sur Depoz';
+      }).catch(function () {}).then(finAttente);
+    } else finAttente();
+    $$('.js-copier', invitation).forEach(function (b) {
+      var libelleCopie = b.textContent, retour = $('.js-copie-retour', invitation);
+      b.addEventListener('click', function () {
+        var cible = $('.js-invit-code', invitation), texte = cible.textContent;
+        var fait = function () {
+          b.textContent = 'Code copié'; if (retour) retour.textContent = 'Code ' + texte + ' copié.';
+          setTimeout(function () { b.textContent = libelleCopie; if (retour) retour.textContent = ''; }, 2400);
+        };
+        var secours = function () {
+          var sel = window.getSelection(), plage = doc.createRange(), ok = false;
+          plage.selectNodeContents(cible); sel.removeAllRanges(); sel.addRange(plage);
+          try { ok = doc.execCommand('copy'); } catch (e) {}
+          if (ok) { sel.removeAllRanges(); fait(); }
+          else if (retour) retour.textContent = 'Le code est sélectionné\u00a0: copie-le avec ton clavier.';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texte).then(fait, secours);
+        else secours();
+      });
+    });
+  }
 
   /* ---------- 3D : fabrique de boîtes ---------- */
   function el(cls, parent) { var d = doc.createElement('div'); d.className = cls; if (parent) parent.appendChild(d); return d; }

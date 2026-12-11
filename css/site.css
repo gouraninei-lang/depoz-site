@@ -408,3 +408,19 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .recu::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: 10%; height: 18%; background: repeating-linear-gradient(90deg, var(--nuit) 0 2px, transparent 2px 4px, var(--nuit) 4px 7px, transparent 7px 9px, var(--nuit) 9px 10px, transparent 10px 13px); }
 @media (max-width: 860px) { .cliches { height: 400px; max-width: 440px; margin: 0 auto; width: 100%; } .cliche { width: 64%; } .cliche figcaption { font-size: 13px; } }
 .tel-barre svg { height: 18px; width: auto; display: block; }
+
+/* ---------- Offre fondateur : 50 places, prix garanti 12 mois ---------- */
+.fondateur-zone { margin-top: clamp(56px, 6vw, 88px); }
+.fondateur { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: clamp(24px, 4vw, 48px); border-radius: 20px; background: var(--nuit); color: #fff; }
+.fondateur :focus-visible { outline-color: var(--lime); }
+.fondateur-sur { font-size: 13.5px; font-weight: 600; color: var(--lime); }
+.fondateur .titre-m { margin-top: 10px; max-width: 20em; }
+.fondateur-texte > p:not(.fondateur-sur) { margin-top: 14px; color: #C3CBE4; max-width: 54ch; }
+.fondateur .lien { color: var(--lime); }
+.fondateur-carte { display: grid; align-content: space-between; gap: 22px; width: 100%; max-width: 380px; min-height: 212px; padding: 20px 22px; border-radius: 16px; background: var(--nuit-2); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.16); }
+.fondateur-carte-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13.5px; font-weight: 600; color: #C3CBE4; }
+.fondateur-carte-tete svg { height: 26px; width: auto; }
+.fondateur-places { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-family: var(--titre); font-weight: 700; font-size: 22px; letter-spacing: -0.02em; line-height: 1.1; }
+.fondateur-places strong { font-weight: 800; font-size: clamp(60px, 8vw, 76px); letter-spacing: -0.05em; line-height: 0.9; color: var(--lime); font-variant-numeric: tabular-nums; }
+.fondateur-num { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-top: 12px; border-top: 1px dashed rgba(255,255,255,.28); font-size: 13.5px; color: #A9B4D6; font-variant-numeric: tabular-nums; }
+@media (min-width: 861px) { .fondateur { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); align-items: center; gap: clamp(32px, 5vw, 72px); } .fondateur-carte { justify-self: end; } }
