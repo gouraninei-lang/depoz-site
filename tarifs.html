@@ -5,13 +5,13 @@
 <script>if(location.protocol==='http:'&&location.hostname==='depozcolis.fr')location.replace('https://depozcolis.fr'+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarifs · Depoz</title>
-<meta name="description" content="3,49 € le passage pour 1 ou 2 colis, 0,50 € par colis en plus, 1,00 € si le point de dépôt est éloigné. Carnets, offre fondateur, fidélité et parrainage.">
+<meta name="description" content="3,49 € le passage pour 1 ou 2 colis, 0,50 € par colis en plus, 1,00 € si le point de dépôt est éloigné. Carnets, offre fondateur et fidélité.">
 <link rel="canonical" href="https://depozcolis.fr/tarifs.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Depoz">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Tarifs · Depoz">
-<meta property="og:description" content="3,49 € le passage pour 1 ou 2 colis, 0,50 € par colis en plus, 1,00 € si le point de dépôt est éloigné. Carnets, offre fondateur, fidélité et parrainage.">
+<meta property="og:description" content="3,49 € le passage pour 1 ou 2 colis, 0,50 € par colis en plus, 1,00 € si le point de dépôt est éloigné. Carnets, offre fondateur et fidélité.">
 <meta property="og:url" content="https://depozcolis.fr/tarifs.html">
 <meta property="og:image" content="https://depozcolis.fr/img/partage.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=9">
+<link rel="stylesheet" href="/css/site.css?v=10">
 </head>
 <body class="page-tarifs">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -71,11 +71,9 @@
   .tarifs-carnets .faits dd { font-size: 19px; }
   @media (max-width: 760px) { .tarifs-carnets { grid-template-columns: 1fr; gap: 48px; } }
 
-  .tarifs-bonus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(32px, 5vw, 72px); }
-  .tarifs-bonus > div { border-top: 2px solid var(--lime); padding-top: 24px; }
+  .tarifs-bonus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 22px clamp(32px, 5vw, 72px); border-top: 2px solid var(--lime); padding-top: 24px; }
   .tarifs-bonus .tarifs-gros { font-family: var(--titre); font-weight: 800; font-size: clamp(64px, 9vw, 120px); letter-spacing: -0.05em; line-height: 0.9; color: var(--lime); font-variant-numeric: tabular-nums; }
-  .tarifs-bonus h3 { margin-top: 22px; }
-  .tarifs-bonus p { margin-top: 12px; color: #C3CBE4; max-width: 44ch; }
+  .tarifs-bonus div p { margin-top: 12px; color: #C3CBE4; max-width: 44ch; }
   @media (max-width: 760px) { .tarifs-bonus { grid-template-columns: 1fr; } }
 
   .tarifs-barre { display: flex; height: 64px; border-radius: 12px; overflow: hidden; }
@@ -220,17 +218,12 @@
 
 <section class="sec nuit" aria-labelledby="bonus-titre">
   <div class="wrap suite--large">
-    <h2 class="titre-l" id="bonus-titre">Fidélité et parrainage.</h2>
+    <h2 class="titre-l" id="bonus-titre">Fidélité.</h2>
     <div class="tarifs-bonus">
+      <p class="tarifs-gros" aria-hidden="true">−50 %</p>
       <div>
-        <p class="tarifs-gros" aria-hidden="true">−50 %</p>
         <h3 class="titre-m">Après 10 passages, le suivant à moitié prix</h3>
         <p>Une fois 10 passages payés et déposés, le passage suivant coûte 1,75 € de moins : 1,74 € au lieu de 3,49 €. Les colis en plus et le supplément pour point éloigné restent au prix normal. Les passages réglés avec un carnet ne comptent pas : le carnet comprend déjà des passages offerts.</p>
-      </div>
-      <div>
-        <p class="tarifs-gros" aria-hidden="true">1 €</p>
-        <h3 class="titre-m">1 € pour toi, 1 € pour ton filleul</h3>
-        <p>Donne ton code parrain. Ton filleul le saisit avant sa première commande. Quand son premier passage payé est déposé, vous recevez chacun 1 € de crédit Depoz.</p>
       </div>
     </div>
   </div>
@@ -244,7 +237,7 @@
     </div>
     <dl class="faits">
       <div><dt>Carte bancaire<small>Le paiement passe par Stripe. Depoz ne voit jamais ton numéro de carte.</small></dt><dd>Stripe</dd></div>
-      <div><dt>Crédit Depoz<small>Alimenté par les carnets, le parrainage et les remboursements.</small></dt><dd>Accepté</dd></div>
+      <div><dt>Crédit Depoz<small>Alimenté par les carnets et les remboursements.</small></dt><dd>Accepté</dd></div>
       <div><dt>Abonnement<small>Tu paies chaque passage, quand tu en as besoin.</small></dt><dd>Aucun</dd></div>
       <div><dt>Pourboire<small>Après un dépôt, 2, 3 ou 5 €, réglé par carte. Reversé en entier au Depozeur.</small></dt><dd>Facultatif</dd></div>
       <div><dt>TVA<small>Art. 293 B du Code général des impôts.</small></dt><dd>Non applicable</dd></div>

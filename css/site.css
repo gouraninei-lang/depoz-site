@@ -422,5 +422,6 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .fondateur-carte-tete svg { height: 26px; width: auto; }
 .fondateur-places { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-family: var(--titre); font-weight: 700; font-size: 22px; letter-spacing: -0.02em; line-height: 1.1; }
 .fondateur-places strong { font-weight: 800; font-size: clamp(60px, 8vw, 76px); letter-spacing: -0.05em; line-height: 0.9; color: var(--lime); font-variant-numeric: tabular-nums; }
+.fondateur-une .fondateur-places .js-places-n { margin-left: -7px; }
 .fondateur-num { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-top: 12px; border-top: 1px dashed rgba(255,255,255,.28); font-size: 13.5px; color: #A9B4D6; font-variant-numeric: tabular-nums; }
 @media (min-width: 861px) { .fondateur { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); align-items: center; gap: clamp(32px, 5vw, 72px); } .fondateur-carte { justify-self: end; } }
