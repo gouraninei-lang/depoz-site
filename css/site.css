@@ -313,7 +313,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .prevenir { padding: clamp(72px, 9vw, 120px) 0; background: var(--papier); }
 .prevenir .titre-l { max-width: 14em; }
 .prevenir .chapo { margin-top: 18px; }
-.etiquette { background: #fff; color: var(--encre); border-radius: 18px; box-shadow: var(--ombre); max-width: 520px; width: 100%; justify-self: end; overflow: hidden; }
+.etiquette { position: relative; background: #fff; color: var(--encre); border-radius: 18px; box-shadow: var(--ombre); max-width: 520px; width: 100%; justify-self: end; }
 .etiquette-bande { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid var(--bord); font-size: 14px; font-weight: 500; color: var(--sous); }
 .etiquette-bande svg { height: 26px; width: auto; display: block; }
 .etiquette-corps { padding: 24px; display: grid; gap: 18px; }
@@ -435,3 +435,11 @@ input, textarea { caret-color: var(--cobalt); }
   @keyframes reimprime { from { clip-path: inset(0 0 100% 0); transform: translateY(-6px); } to { clip-path: inset(0 0 0 0); transform: none; } }
 }
 .etiquette-ok .tampon { transform: rotate(-4deg); border: 1.5px solid currentColor; background: #fff; letter-spacing: .01em; }
+
+/* ---------- Mascotte : le chien cobalt à l'oreille lime ---------- */
+.etiquette { margin-top: 64px; }
+.etiquette-chien { position: absolute; right: 22px; top: -98px; width: 118px; height: auto; pointer-events: none; z-index: 1; }
+.etiquette-bande { padding-right: 150px; }
+.chien-heros { position: absolute; right: -28px; bottom: -34px; width: 168px; height: auto; z-index: 2; pointer-events: none; filter: drop-shadow(0 10px 14px rgba(11,23,54,.14)); }
+@media (max-width: 899px) { .chien-heros { width: 128px; right: -6px; bottom: -26px; } }
+@media (max-width: 420px) { .etiquette-chien { width: 100px; top: -84px; right: 14px; } .etiquette-bande { padding-right: 120px; } }

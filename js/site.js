@@ -99,6 +99,8 @@
           var ok = $('.etiquette-ok', form.parentNode), n = +j.voisins || 0;
           $('.js-ou', ok).textContent = cp.value;
           $('.js-voisins', ok).textContent = n > 1 ? 'Déjà ' + n + ' inscrits dans le ' + cp.value + '. Plus il y a d’inscrits près de chez toi, plus on ouvre vite.' : 'Plus il y a d’inscrits près de chez toi, plus on ouvre vite.';
+          var chien = form.closest('.etiquette') && $('.etiquette-chien', form.closest('.etiquette'));
+          if (chien) chien.src = '/img/mascotte/chien-bravo.svg';
           form.hidden = true; ok.hidden = false; ok.setAttribute('tabindex', '-1'); ok.focus({ preventScroll: true });
         })
         .catch(function (err) {
