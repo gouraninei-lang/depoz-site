@@ -1,0 +1,32 @@
+/* Comment ça marche : compléments à site.css */
+.cm-plan { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--bord); }
+.cm-plan ol { display: grid; gap: 10px; }
+.cm-plan a { display: inline-flex; align-items: center; gap: 12px; font-size: 15.5px; font-weight: 500; color: var(--gris); text-decoration: none; }
+.cm-plan a:hover { color: var(--cobalt); }
+.cm-plan .etape-num { width: 26px; height: 26px; font-size: 13px; }
+
+.cm-ecran { width: 100%; max-width: 300px; justify-self: center; }
+.cm-ecran--tete { max-width: 320px; }
+.cm-photo { width: 100%; max-width: 440px; justify-self: end; }
+.cm-photo--gauche { justify-self: start; }
+@media (max-width: 899px) { .cm-photo, .cm-photo--gauche { justify-self: center; max-width: 400px; } .cm-ecran { max-width: 280px; } }
+
+.cm-lignes { border-top: 1px solid var(--bord); }
+.cm-lignes > div { padding: 20px 0; border-bottom: 1px solid var(--bord); }
+.cm-lignes p { margin-top: 6px; color: var(--gris); max-width: 52ch; }
+.cm-lignes p + p { margin-top: 10px; }
+@media (min-width: 760px) {
+  .cm-lignes--2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 5vw, 72px); }
+  .cm-lignes--2 > div { padding: 28px 0 32px; }
+}
+
+.cm-suite { border-top: 1px solid var(--bord); }
+.cm-suite li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--bord); }
+.cm-suite p { margin-top: 4px; color: var(--gris); }
+.sec--papier .cm-suite .etape-num { background: #fff; }
+
+.cm-transporteurs { display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.cm-transporteurs li { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+
+.nuit .faits dt small { color: #B9C2DC; }
+.puces--neutre li::before { top: 0.62em; left: 5px; width: 7px; height: 7px; background: var(--sous); }

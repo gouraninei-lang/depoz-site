@@ -1,0 +1,5 @@
+/* Page 404 */
+.p404 { padding-bottom: clamp(64px, 8vw, 112px); }
+.p404 .note { margin-top: 28px; }
+.p404-photo { width: 100%; max-width: 420px; justify-self: end; }
+@media (max-width: 899px) { .p404-photo { justify-self: start; max-width: 320px; } }

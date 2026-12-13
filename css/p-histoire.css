@@ -1,0 +1,19 @@
+/* Page L’histoire : compléments à site.css */
+.hi-photo { width: 100%; max-width: 440px; }
+.hi-photo--droite { justify-self: end; }
+@media (max-width: 899px) { .hi-photo { max-width: 400px; } }
+.hi-idee-titre { max-width: 9em; }
+
+.hi-regles { border-top: 1px solid var(--bord-fort); }
+.hi-regles li { display: grid; gap: 8px clamp(24px, 5vw, 72px); padding: 26px 0; border-bottom: 1px solid var(--bord-fort); }
+.hi-regles p { color: var(--gris); max-width: 56ch; }
+@media (min-width: 760px) { .hi-regles li { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
+.hi-apres { margin-top: 28px; }
+
+.hi-faits dd { text-align: right; }
+@media (max-width: 480px) { .hi-faits dd { white-space: normal; } }
+.hi-ecran { width: 100%; max-width: 290px; justify-self: center; }
+@media (max-width: 899px) { .hi-ecran { max-width: 250px; } }
+
+.hi-etapes .etape-texte { padding-bottom: 28px; }
+.nuit .hi-chute { color: #fff; font-weight: 500; }

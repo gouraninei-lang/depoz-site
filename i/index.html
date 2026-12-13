@@ -19,9 +19,10 @@
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" href="/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=10">
+<link rel="stylesheet" href="/css/site.css?v=11">
+<link rel="stylesheet" href="/css/p-invitation.css?v=11">
 </head>
 <body class="page-invitation">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -35,31 +36,14 @@
 </header>
 <main id="contenu" class="invitation">
 <style>
-  .invit-haut { padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(64px, 7vw, 96px); }
-  .invit-haut .titre-l { max-width: 12em; overflow-wrap: anywhere; }
-  .invit-haut .chapo strong { color: #fff; font-weight: 600; }
-  .invit-sur { margin-bottom: 14px; font-size: 13.5px; font-weight: 600; color: #fff; }
-  .invit-places { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin-top: 18px; padding: 9px 16px 10px; border-radius: 10px; background: var(--lime); color: var(--nuit); font-family: var(--titre); font-weight: 700; font-size: 19px; letter-spacing: -0.02em; line-height: 1.1; }
-  .invit-places strong { font-weight: 800; font-size: 30px; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
-  .fondateur-une .invit-places .js-places-n { margin-left: -4px; }
-  .fondateur-carte [data-si="invite"] .fondateur-places { gap: 8px 10px; }
-  .invit-bientot { margin-top: 20px; font-size: 15px; color: #fff; }
-  .invit-haut .etiquette { justify-self: end; }
-  .invit-coupon { margin-top: clamp(28px, 3vw, 40px); max-width: 400px; padding: 24px 24px 28px; }
-  .invit-coupon .ticket-tete { padding-bottom: 14px; }
-  .invit-code { padding: 18px 0 16px; font-family: var(--titre); font-weight: 800; font-size: clamp(44px, 13vw, 64px); letter-spacing: 0.02em; line-height: 1; overflow-wrap: anywhere; -webkit-user-select: all; user-select: all; }
-  .invit-coupon .btn { width: 100%; }
-  .invit-note { margin-top: 14px; padding-top: 14px; border-top: 1px dashed #D3D8E6; font-size: 15px; color: var(--gris); }
   .invit-attente .invit-tete { opacity: 0; animation: invit-voir 0s linear 5s forwards; }
   @keyframes invit-voir { to { opacity: 1; } }
-  @media (max-width: 860px) { .invit-haut .etiquette { justify-self: stretch; margin-top: 20px; } }
 </style>
 
-<section class="prevenir invit-haut" aria-labelledby="invit-titre">
-  <div class="wrap duo">
+<section class="tete-page invit-haut" aria-labelledby="invit-titre">
+  <div class="wrap duo duo--centre">
     <div class="invit-tete">
-      <p class="invit-sur">Invitation</p>
-      <h1 class="titre-l js-invit-titre" id="invit-titre">Tu es invité sur Depoz.</h1>
+      <h1 class="titre-xl js-invit-titre" id="invit-titre">Tu es invité sur Depoz.</h1>
       <p class="chapo" data-si="generique">Tu as vendu sur Vinted. Un Depozeur vérifié passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt.</p>
       <p class="invit-bientot" data-si="generique">Bientôt sur l’App Store et Google Play. Laisse ton e-mail : on t’écrit le jour de l’ouverture.</p>
       <div class="invit-offre" data-si="invite" data-fondateur hidden>
@@ -114,7 +98,7 @@
   </div>
 </section>
 
-<section class="sec sec--papier" aria-label="Offre fondateur">
+<section class="sec sec--papier sec--serre" aria-label="Offre fondateur">
   <div class="wrap">
   <div class="fondateur" data-fondateur>
     <div class="fondateur-texte">
@@ -136,16 +120,17 @@
 </section>
 
 <section class="sec">
-  <div class="wrap duo duo--etroit">
+  <div class="wrap duo duo--centre">
     <div class="suite">
       <h2 class="titre-l">Depoz, en trois lignes.</h2>
+      <dl class="faits">
+        <div><dt>Le passage<small>Pour 1 ou 2 colis. Un Depozeur vérifié vient les chercher chez toi.</small></dt><dd>3,49 €</dd></div>
+        <div><dt>La preuve<small>Une photo à l’enlèvement, une photo du reçu au dépôt.</small></dt><dd>2 photos</dd></div>
+        <div><dt>La garantie<small>Par colis au maximum, entre l’enlèvement et le dépôt, sur justificatif.</small></dt><dd>100 €</dd></div>
+      </dl>
       <p><a class="lien" href="/comment-ca-marche.html">Voir comment ça marche</a></p>
     </div>
-    <dl class="faits">
-      <div><dt>Le passage<small>Pour 1 ou 2 colis. Un Depozeur vérifié vient les chercher chez toi.</small></dt><dd>3,49 €</dd></div>
-      <div><dt>La preuve<small>Une photo à l’enlèvement, une photo du reçu au dépôt.</small></dt><dd>2 photos</dd></div>
-      <div><dt>La garantie<small>Par colis au maximum, entre l’enlèvement et le dépôt, sur justificatif.</small></dt><dd>100 €</dd></div>
-    </dl>
+    <div class="invit-ecran"><div class="tel"><img src="/img/ecrans/depose.jpg" alt="Écran de l’app Depoz : les colis sont déposés, avec la photo du reçu" width="642" height="1389" loading="lazy"></div></div>
   </div>
 </section>
 </main>
@@ -193,6 +178,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=10" defer></script>
+<script src="/js/site.js?v=11" defer></script>
 </body>
 </html>

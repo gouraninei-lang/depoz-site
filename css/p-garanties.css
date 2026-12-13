@@ -1,0 +1,19 @@
+/* Garanties : compléments à site.css */
+.ga-resume { margin-top: 32px; max-width: 34em; }
+.ga-photo { width: 100%; max-width: 420px; justify-self: end; }
+@media (max-width: 899px) { .ga-photo { justify-self: center; max-width: 400px; } }
+
+.ga-vue { margin-top: clamp(56px, 7vw, 96px); }
+.ga-ecran { width: 100%; max-width: 300px; justify-self: center; }
+@media (max-width: 899px) { .ga-vue .ga-ecran { order: 2; } .ga-ecran { max-width: 280px; } }
+
+.ga-suite { border-top: 1px solid var(--bord); }
+.ga-suite li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--bord); }
+.ga-suite p { margin-top: 4px; color: var(--gris); }
+
+.nuit .faits dd.ga-couvert { color: var(--lime); }
+.ga-reclamation { align-self: start; }
+
+.nuit .faits dt small { color: #B9C2DC; }
+.puces--neutre li::before { top: 0.62em; left: 5px; width: 7px; height: 7px; background: var(--sous); }
+.nuit .texte strong { color: #fff; }

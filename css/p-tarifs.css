@@ -1,0 +1,17 @@
+/* Tarifs : compléments à site.css */
+.ta-faits dt small { max-width: 46ch; }
+.ta-ticket { width: 100%; max-width: 440px; justify-self: end; }
+.ta-mention { margin-top: 14px; }
+@media (max-width: 899px) { .ta-ticket { justify-self: start; } }
+
+.ta-tableau th small { display: block; font-weight: 400; }
+.ta-tableau td, .ta-tableau thead th:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ta-tableau td { font-size: 17px; font-weight: 600; }
+.ta-tableau tbody th { font-size: 15.5px; font-weight: 500; color: var(--encre); }
+
+.ta-carnets { display: grid; gap: 24px; }
+.ta-carnets .ticket { max-width: none; }
+@media (min-width: 760px) { .ta-carnets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; } }
+.ta-apres { margin-top: 32px; }
+
+.nuit .faits dt small { color: #B9C2DC; }

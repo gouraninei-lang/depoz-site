@@ -1,0 +1,28 @@
+/* Page Devenir Depozeur : compléments à site.css */
+.dz-tete-note { margin-top: 28px; }
+.dz-tete-ecran { width: 100%; max-width: 300px; justify-self: center; }
+@media (max-width: 899px) { .dz-tete-ecran { max-width: 260px; } }
+.suite > .dz-sous { margin-top: 36px; }
+.suite > .dz-sous + * { margin-top: 12px; }
+.dz-photo { width: 100%; max-width: 460px; justify-self: end; }
+
+.nuit .dz-limite-n { color: #fff; font-size: clamp(22px, 2.2vw, 26px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; max-width: 15em; }
+.nuit .dz-limite-n strong { display: block; margin-bottom: 10px; font-size: clamp(88px, 11vw, 132px); font-weight: 600; line-height: .85; letter-spacing: -0.05em; color: var(--lime); font-variant-numeric: tabular-nums; }
+
+.dz-ticket { justify-self: end; }
+@media (max-width: 899px) { .dz-ticket { justify-self: stretch; } }
+
+.dz-journees { align-items: start; }
+.dz-journees .carte > p { margin-top: 8px; }
+.dz-journees .faits { margin-top: 22px; }
+.dz-journees .faits dt small { font-size: 14.5px; }
+.carte .dz-total { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 0; padding-top: 18px; color: var(--encre); font-weight: 500; }
+.dz-total strong { font-size: 32px; font-weight: 600; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dz-apres { margin-top: 24px; }
+
+.suite > .dz-deroule-ecran { max-width: 240px; margin-top: 36px; }
+@media (max-width: 899px) { .dz-deroule-ecran { display: none; } }
+.dz-deroule { border-top: 1px solid var(--bord); }
+.dz-deroule li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--bord); }
+.dz-deroule .etape-num { margin-top: -2px; }
+.dz-deroule p { margin-top: 6px; color: var(--gris); font-size: 16px; max-width: 60ch; }

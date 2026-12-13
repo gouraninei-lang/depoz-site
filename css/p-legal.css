@@ -1,0 +1,4 @@
+/* Pages légales : complément à la mise en page .legal de site.css */
+.legal .cadre { margin-top: 32px; }
+.legal .cadre h2 { margin-top: 0; }
+.legal .cadre .btn { margin-top: 6px; color: #fff; text-decoration: none; }

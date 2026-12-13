@@ -18,9 +18,9 @@
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" href="/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=10">
+<link rel="stylesheet" href="/css/site.css?v=11">
 </head>
 <body class="page-index">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -34,110 +34,89 @@
 </header>
 <main id="contenu">
 <section class="ouverture">
-  <div class="wrap">
+  <div class="wrap duo">
     <div>
-      <h1 class="titre-xl"><span>Tes colis partent aujourd’hui.</span><span class="bleu">Pas toi.</span></h1>
-      <p class="chapo">Tu as vendu sur Vinted. Un Depozeur vérifié passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt.</p>
+      <h1 class="titre-xl">Tes colis partent aujourd’hui. <span class="bleu">Pas toi.</span></h1>
+      <p class="chapo">Tu as vendu sur Vinted ? Un Depozeur passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt dans l’app.</p>
       <div class="actions">
         <a class="btn" href="/lancement.html">Me prévenir du lancement</a>
-        <a class="lien" href="#trajet">Voir le trajet d’un colis</a>
+        <a class="lien lien--fleche" href="/comment-ca-marche.html">Comment ça marche</a>
       </div>
-      <p class="repere"><strong>3,49 € le passage</strong>, pour 1 ou 2 colis. Ouverture à Strasbourg, bientôt sur iPhone et Android.</p>
+      <p class="repere"><span><strong>3,49 €</strong>&nbsp;le passage, 1 ou 2 colis</span><span>Strasbourg et alentours</span><span>iPhone et Android</span></p>
     </div>
-    <div class="vitrine" aria-hidden="true"></div>
-  </div>
-</section>
-
-<section class="trajet" id="trajet" aria-labelledby="trajet-titre">
-  <div class="trajet-piste">
-    <div class="trajet-fixe">
-      <div class="wrap trajet-tete">
-        <h2 class="titre-l" id="trajet-titre">De ta porte au relais, sans toi.</h2>
-        <p class="statut" data-etat="0" aria-hidden="true"><i></i><span>Recherche d’un Depozeur</span></p>
-      </div>
-      <div class="trajet-scene" aria-hidden="true"></div>
-      <div class="trajet-textes">
-        <div class="wrap">
-          <ol>
-            <li class="actif">
-              <h3>Tu réserves dans l’app</h3>
-              <p>Le nombre de colis, et le moment : dès que possible, ou un créneau d’une heure entre 8 h et 21 h.</p>
-            </li>
-            <li>
-              <h3>Un Depozeur passe chez toi</h3>
-              <p>Tu lui remets tes colis, ou tu laisses le sac fermé devant ta porte. Une photo est prise à l’enlèvement.</p>
-            </li>
-            <li>
-              <h3>C’est déposé</h3>
-              <p>Au point relais ou au casier de ton transporteur. Tu reçois la photo du reçu.</p>
-            </li>
-          </ol>
-        </div>
+    <div class="scene">
+      <div class="scene-photo"><img src="/img/photos/siege.jpg" alt="Des colis Vinted étiquetés posés sur le siège passager d’une voiture" width="1080" height="1920" fetchpriority="high"></div>
+      <div class="tel"><img src="/img/ecrans/suivi.jpg" alt="Écran de suivi de l’app Depoz : le Depozeur arrive, avec le code de remise" width="642" height="1389"></div>
+      <div class="scene-bulle" aria-hidden="true">
+        <span class="pastille"><svg viewBox="0 0 20 20" fill="none"><path d="M5 10.5l3.2 3.2L15 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><b>Colis déposés</b><span>Photo du reçu à 18:41</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap duo duo--centre">
-    <div class="suite">
-      <h2 class="titre-l">Tu sais toujours où en sont tes colis.</h2>
-      <p class="chapo">L’app te prévient à chaque étape et te montre ton Depozeur en route. À la fin, tu reçois la photo du reçu de dépôt.</p>
-      <ul class="puces texte">
-        <li>Deux photos : une à l’enlèvement, une au dépôt.</li>
-        <li>Pas d’imprimante ? Une capture du QR code Vinted suffit, ton Depozeur le montre au relais.</li>
-        <li>Relais plein ou fermé : il dépose au point le plus proche du même transporteur.</li>
-      </ul>
-      <p><a class="lien" href="/comment-ca-marche.html">Tout le déroulé, étape par étape</a></p>
+<div class="bande">
+  <div class="wrap">
+    <p>Pour tous les points relais</p>
+    <ul><li>Mondial Relay</li><li>Vinted Go</li><li>Relais Colis</li><li>Chronopost</li><li>Colissimo</li><li>UPS</li><li>DHL</li></ul>
+  </div>
+</div>
+
+<section class="sec" id="etapes">
+  <div class="wrap">
+    <div class="entete-sec">
+      <h2 class="titre-l">Trois étapes, et tu n’as pas bougé.</h2>
+      <p class="chapo">Tu réserves dans l’app. Le reste se passe sans toi : l’app te prévient à chaque étape et te montre ton Depozeur en route.</p>
     </div>
-    <div class="tel-zone" aria-hidden="true">
-      <div class="tel">
-        <div class="tel-ecran">
-          <div class="tel-barre"><span>18:42</span><svg class="logo-depoz" viewBox="-598 -2040 6819 3108" aria-hidden="true"><rect x="-598" y="-2040" width="6819" height="3108" rx="760" fill="#3B5BFF"/><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg></div>
-          <p class="tel-titre">Ton passage</p>
-          <p class="tel-sous">2 colis · Mondial Relay</p>
-          <div class="tel-carte">
-            <span class="tel-etat"><i></i>Déposé</span>
-            <ul class="tel-fil">
-              <li><b>Depozeur en route</b><time>18:05</time></li>
-              <li><b>Colis récupérés</b><time>18:17</time></li>
-              <li><b>Déposé</b><time>18:41</time></li>
-            </ul>
-          </div>
-          <div class="tel-recu">
-            <div class="vignette"></div>
-            <div><b>Photo du reçu</b><span>Reçue à 18:41</span></div>
-          </div>
-          <div class="tel-recu">
-            <div class="vignette" style="height:44px;border-radius:50%;width:44px;box-shadow:none;background:#E0EAFF"></div>
-            <div><b>Ton Depozeur</b><span>Identité vérifiée</span></div>
-          </div>
-          <div class="tel-bas"><div>Laisser un avis</div></div>
+    <ol class="etapes">
+      <li class="etape">
+        <div class="etape-texte">
+          <span class="etape-num">1</span>
+          <h3>Tu réserves un passage</h3>
+          <p>Le nombre de colis, le transporteur et le moment : dès que possible, ou le créneau d’une heure qui t’arrange, entre 8 h et 21 h.</p>
         </div>
-      </div>
-    </div>
+        <div class="etape-ecran"><div class="tel"><img src="/img/ecrans/recap.jpg" alt="Écran de réservation d’un passage dans l’app Depoz" width="642" height="1389" loading="lazy"></div></div>
+      </li>
+      <li class="etape">
+        <div class="etape-texte">
+          <span class="etape-num">2</span>
+          <h3>Un Depozeur passe chez toi</h3>
+          <p>Tu lui remets tes colis avec ton code de remise, ou tu laisses le sac fermé devant ta porte. Une photo est prise à l’enlèvement.</p>
+        </div>
+        <div class="etape-ecran"><div class="tel"><img src="/img/ecrans/suivi.jpg" alt="Écran de suivi : le Depozeur est en route" width="642" height="1389" loading="lazy"></div></div>
+      </li>
+      <li class="etape">
+        <div class="etape-texte">
+          <span class="etape-num">3</span>
+          <h3>C’est déposé</h3>
+          <p>Au point relais ou au casier de ton transporteur. Tu reçois la photo du reçu de dépôt.</p>
+        </div>
+        <div class="etape-ecran"><div class="tel"><img src="/img/ecrans/depose.jpg" alt="Écran de confirmation : les colis sont déposés" width="642" height="1389" loading="lazy"></div></div>
+      </li>
+    </ol>
+    <p class="note" style="margin-top:24px">Pas d’imprimante ? Une capture du QR code Vinted suffit, ton Depozeur le montre au relais. <a class="lien" href="/comment-ca-marche.html">Tout le déroulé</a></p>
   </div>
 </section>
 
 <section class="sec sec--papier">
-  <div class="wrap duo">
+  <div class="wrap duo duo--centre">
     <div class="suite">
-      <h2 class="titre-l">Un prix que tu connais avant de réserver.</h2>
-      <p class="chapo">Tu paies le passage, pas le colis. Deux colis coûtent le même prix qu’un seul.</p>
+      <h2 class="titre-l">Le prix est affiché avant de réserver.</h2>
+      <p class="chapo">Tu paies le passage, pas le colis : deux colis coûtent le même prix qu’un seul.</p>
       <dl class="faits">
-        <div><dt>Carnet : 10 passages + 1 offert<small>Pour ceux qui vendent chaque semaine. Sans abonnement, sans date limite.</small></dt><dd>34,90 €</dd></div>
-        <div><dt>Fidélité<small>Après 10 passages payés et déposés, le suivant est à moitié prix.</small></dt><dd>−50 %</dd></div>
+        <div><dt>Carnet de 10 passages + 1 offert<small>Pour ceux qui vendent chaque semaine. Sans abonnement, sans date limite.</small></dt><dd>34,90 €</dd></div>
+        <div><dt>Fidélité<small>Après 10 passages payés et déposés, le suivant est à moitié prix.</small></dt><dd>−50 %</dd></div>
       </dl>
       <p><a class="lien" href="/tarifs.html">Voir tous les tarifs</a></p>
     </div>
-    <div class="ticket">
+    <div class="ticket" style="justify-self:end">
       <div class="ticket-tete"><svg class="logo-depoz" viewBox="-598 -2040 6819 3108" aria-hidden="true"><rect x="-598" y="-2040" width="6819" height="3108" rx="760" fill="#3B5BFF"/><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg><span>Ton passage</span></div>
       <dl class="ticket-lignes">
-        <div><dt>Passage, 1 ou 2 colis</dt><dd>3,49 €</dd></div>
-        <div><dt>Colis en plus<small>par colis, à partir du 3<sup>e</sup></small></dt><dd>+ 0,50 €</dd></div>
-        <div><dt>Point de dépôt éloigné<small>s’il est à plus de 1,5 km de chez toi</small></dt><dd>+ 1,00 €</dd></div>
+        <div><dt>Passage, 1 ou 2 colis</dt><dd>3,49 €</dd></div>
+        <div><dt>Colis en plus<small>par colis, à partir du 3<sup>e</sup></small></dt><dd>+ 0,50 €</dd></div>
+        <div><dt>Point de dépôt éloigné<small>s’il est à plus de 1,5 km de chez toi</small></dt><dd>+ 1,00 €</dd></div>
       </dl>
-      <p class="ticket-total"><span>Le plus souvent</span><strong>3,49 €</strong></p>
+      <p class="ticket-total"><span>Le plus souvent</span><strong>3,49 €</strong></p>
       <div class="ticket-code" aria-hidden="true"></div>
     </div>
   </div>
@@ -146,70 +125,90 @@
     <div class="fondateur-texte">
       <p class="fondateur-sur">Offre fondateur</p>
       <h3 class="titre-m" data-si="ouvert">Ton prix de lancement, garanti 12 mois.</h3>
-      <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs : leur prix de lancement (3,49 € le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
+      <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs : leur prix de lancement (3,49 € le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
       <p data-si="ouvert"><a class="lien" href="/lancement.html">Me prévenir du lancement</a></p>
       <h3 class="titre-m" data-si="complet" hidden>Les 50 places sont prises.</h3>
-      <p data-si="complet" hidden>Les Membres fondateurs sont au complet : les 50 cartes numérotées ont trouvé leur vendeur.</p>
+      <p data-si="complet" hidden>Les Membres fondateurs sont au complet : les 50 cartes numérotées ont trouvé leur vendeur.</p>
     </div>
     <div class="fondateur-carte">
       <div class="fondateur-carte-tete"><svg class="logo-depoz" viewBox="-598 -2040 6819 3108" aria-hidden="true"><rect x="-598" y="-2040" width="6819" height="3108" rx="760" fill="#3B5BFF"/><path d="M509 23C648 23 758 -40 813 -163H814V0H1155V-1490H810V-914H809C742 -1026 643 -1079 506 -1079C238 -1079 52 -853 52 -530C52 -196 232 23 509 23ZM605 -252C479 -252 401 -356 401 -530C401 -702 479 -805 605 -805C735 -805 824 -697 824 -530C824 -361 735 -252 605 -252Z" fill="#FFFFFF"/><path d="M1765 24C2032 24 2245 -125 2284 -338H1975C1950 -268 1878 -224 1777 -224C1641 -224 1561 -309 1557 -443H2292V-536C2292 -856 2073 -1080 1756 -1080C1443 -1080 1221 -850 1221 -528C1221 -206 1441 24 1765 24ZM1559 -649C1574 -760 1649 -826 1765 -826C1880 -826 1956 -760 1971 -649Z" fill="#FFFFFF"/><path d="M2354 418H2698V-157H2702C2757 -40 2861 23 3000 23C3277 23 3456 -196 3456 -530C3456 -853 3270 -1079 3003 -1079C2866 -1079 2762 -1025 2699 -918H2694V-1056H2354ZM2903 -252C2773 -252 2684 -361 2684 -530C2684 -697 2773 -805 2903 -805C3030 -805 3108 -702 3108 -530C3108 -356 3030 -252 2903 -252Z" fill="#FFFFFF"/><path d="M4035 24C4366 24 4590 -193 4590 -528C4590 -861 4366 -1080 4035 -1080C3704 -1080 3479 -861 3479 -528C3479 -193 3704 24 4035 24ZM4035 -250C3914 -250 3828 -349 3828 -528C3828 -706 3915 -806 4035 -806C4155 -806 4242 -706 4242 -528C4242 -349 4155 -250 4035 -250Z" fill="#C6F36B"/><path d="M4657 0H5571V-266H5072V-268L5562 -817V-1056H4657V-788H5158V-786L4657 -226Z" fill="#FFFFFF"/></svg><span>Membre fondateur</span></div>
       <p class="fondateur-places" data-si="ouvert"><span class="js-places-avant" hidden></span><strong class="js-places-n">50</strong><span class="js-places-apres">places</span></p>
       <p class="fondateur-places" data-si="complet" hidden><strong>50</strong><span>cartes sur 50 attribuées</span></p>
-      <p class="fondateur-num"><span>Carte numérotée</span><span>N° 1 à 50</span></p>
+      <p class="fondateur-num"><span>Carte numérotée</span><span>N° 1 à 50</span></p>
     </div>
   </div>
-  </div>
-</section>
-
-<section class="sec nuit">
-  <div class="wrap suite--large">
-    <h2 class="titre-l">Deux garanties, écrites noir sur blanc.</h2>
-    <div class="garanties">
-      <div>
-        <h3>Pas déposé à temps, passage remboursé</h3>
-        <p>Si tes colis ne sont pas déposés une heure après la fin de ton créneau (ou à 22 h pour un passage « dès que possible »), tu récupères le prix du passage depuis l’app. Ils sont quand même déposés au plus vite.</p>
-      </div>
-      <div>
-        <h3>Colis perdu, indemnisé jusqu’à 100 €</h3>
-        <p>Entre la photo d’enlèvement et la photo du dépôt, chaque colis est couvert en cas de perte, de vol ou de dommage, sur justificatif et dans la limite de son prix de vente.</p>
-      </div>
-    </div>
-    <p><a class="btn btn--contour" href="/garanties.html">Lire les garanties en détail</a></p>
   </div>
 </section>
 
 <section class="sec">
-  <div class="wrap duo">
-    <div class="suite">
-      <h2 class="titre-l">Qui passe chez toi ?</h2>
-      <p class="chapo">Un Depozeur : un particulier majeur, vérifié par sa pièce d’identité et un selfie avant son premier passage.</p>
-      <div class="texte">
-        <p>Il ne voit ton adresse précise et ton numéro qu’après avoir accepté ta demande. Après le dépôt, tu peux lui laisser un avis.</p>
-        <p>Il dépose tes colis sur un trajet qu’il fait déjà. C’est du cotransportage, le même principe que le covoiturage, pour des colis.</p>
-      </div>
+  <div class="wrap duo duo--centre">
+    <div class="photos-2">
+      <figure class="photo photo--portrait"><img src="/img/photos/arrivee.jpg" alt="Une résidence de Strasbourg, devant laquelle le Depozeur arrive" width="1080" height="1920" loading="lazy"></figure>
+      <figure class="photo photo--portrait"><img src="/img/photos/colis.jpg" alt="Un colis Vinted étiqueté tenu à la main, étiquette floutée" width="1080" height="1920" loading="lazy"></figure>
     </div>
     <div class="suite">
-      <h3 class="titre-m">Les transporteurs pris en charge</h3>
-      <ul class="transporteurs">
-        <li>Mondial Relay</li><li>Vinted Go</li><li>Relais Colis</li><li>Chronopost</li><li>Colissimo</li><li>UPS</li><li>DHL</li>
+      <h2 class="titre-l">Qui passe chez toi ?</h2>
+      <p class="chapo">Un Depozeur : un particulier majeur, vérifié avec sa pièce d’identité et un selfie avant son premier passage.</p>
+      <ul class="puces texte">
+        <li>Il ne voit ton adresse précise et ton numéro qu’après avoir accepté ta demande.</li>
+        <li>Il dépose tes colis sur un trajet qu’il fait déjà : c’est du cotransportage, comme le covoiturage, mais pour des colis.</li>
+                <li>Après le dépôt, tu peux lui laisser un avis.</li>
       </ul>
-      <p class="note">Bureau de poste, relais commerçant ou casier : l’app indique à ton Depozeur le bon point de dépôt.</p>
     </div>
   </div>
 </section>
 
-<section class="sec sec--papier">
+<section class="sec nuit">
+  <div class="wrap">
+    <div class="entete-sec">
+      <h2 class="titre-l">Deux garanties, écrites noir sur blanc.</h2>
+      <p class="chapo">Si quelque chose se passe mal, tu sais à l’avance ce que tu récupères.</p>
+    </div>
+    <div class="garanties">
+      <div>
+        <span class="montant">Remboursé</span>
+        <h3>Pas déposé à temps, passage remboursé</h3>
+        <p>Si tes colis ne sont pas déposés une heure après la fin de ton créneau (ou à 22 h pour un passage « dès que possible »), tu récupères le prix du passage depuis l’app. Ils sont quand même déposés au plus vite.</p>
+      </div>
+      <div>
+        <span class="montant">100 €</span>
+        <h3>Colis perdu, indemnisé jusqu’à 100 €</h3>
+        <p>Entre la photo d’enlèvement et la photo du dépôt, chaque colis est couvert en cas de perte, de vol ou de dommage, sur justificatif et dans la limite de son prix de vente.</p>
+      </div>
+    </div>
+    <p style="margin-top:32px"><a class="btn btn--contour" href="/garanties.html">Lire les garanties en détail</a></p>
+  </div>
+</section>
+
+<section class="sec">
   <div class="wrap duo duo--centre">
-    <div class="scene3d" data-scene="consigne" aria-hidden="true"></div>
     <div class="suite">
-      <h2 class="titre-l">Tu passes devant un relais tous les jours ?</h2>
-      <p class="chapo">Deviens Depozeur. Tu déposes des colis sur ta route, à pied, à vélo, en scooter ou en voiture, et tu reçois 2,40 € de participation aux frais par passage.</p>
-      <div class="texte"><p>Pas de statut à créer, pas d’horaires, pas d’objectif. Tu te connectes quand tu veux et tu prends les demandes qui sont sur ton trajet.</p></div>
+      <h2 class="titre-l">Tu passes devant un relais tous les jours ?</h2>
+      <p class="chapo">Deviens Depozeur. Tu déposes des colis sur ta route, à pied, à vélo, en scooter ou en voiture, et tu reçois 2,40 € de participation aux frais par passage.</p>
+      <p class="texte">Pas de statut à créer, pas d’horaires, pas d’objectif. Tu te connectes quand tu veux et tu prends les demandes qui sont sur ton trajet.</p>
       <p><a class="btn btn--nuit" href="/depozeurs.html">Devenir Depozeur</a></p>
+    </div>
+    <figure class="photo photo--portrait" style="max-width:460px;justify-self:end;width:100%"><img src="/img/photos/conduite.jpg" alt="Vue depuis le volant, dans une rue près de Strasbourg" width="1080" height="1920" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="sec sec--trait">
+  <div class="wrap duo">
+    <div class="suite">
+      <h2 class="titre-l">Questions fréquentes</h2>
+      <p class="chapo">Les réponses courtes. Le reste est sur la page d’aide.</p>
+      <p><a class="lien" href="/support.html">Toutes les questions</a></p>
+    </div>
+    <div class="faq">
+      <details><summary>Mes colis doivent-ils être prêts ?</summary><p>Oui : emballés, fermés et étiquetés (ou avec le QR code de dépôt).</p></details>
+      <details><summary>Je ne serai pas là, c’est possible ?</summary><p>Oui. Laisse ton sac fermé devant ta porte ou chez ton gardien. Tu reçois une photo à l’enlèvement et une au dépôt.</p></details>
+      <details><summary>Et si mon relais est plein ou fermé ?</summary><p>Ton Depozeur dépose au point le plus proche du même transporteur.</p></details>
+      <details><summary>Faut-il recharger un crédit ?</summary><p>Non. Tu paies chaque passage quand tu réserves. Si tu envoies souvent, le carnet coûte 34,90 € : 10 passages + 1 offert, sans abonnement et sans date limite.</p></details>
     </div>
   </div>
 </section>
 </main>
+
 <section class="prevenir" id="prevenir" aria-labelledby="prevenir-titre">
   <div class="wrap duo duo--centre">
     <div>
@@ -297,6 +296,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=10" defer></script>
+<script src="/js/site.js?v=11" defer></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+/* Page Me prévenir du lancement : compléments à site.css */
+.la-tete .titre-xl { max-width: 12em; }
+.la-points { margin-top: 32px; max-width: 34em; }
+.la-points > div { padding: 16px 0; }
+.sec--papier .faq summary::after { background-color: #fff; }

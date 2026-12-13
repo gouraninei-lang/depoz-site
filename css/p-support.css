@@ -1,0 +1,13 @@
+/* Page Aide : compléments à site.css */
+.su-rubriques { margin-top: 28px; gap: 10px; }
+.su-contact { width: 100%; max-width: 480px; justify-self: end; }
+.su-contact dd { text-align: right; }
+@media (max-width: 899px) { .su-contact { justify-self: stretch; max-width: none; } }
+@media (max-width: 480px) { .su-contact > div { flex-direction: column; gap: 6px; } .su-contact dd { text-align: left; white-space: normal; } }
+@media (min-width: 900px) { .su-colle { position: sticky; top: calc(var(--entete) + 32px); } }
+.su-liste { margin: 10px 0; }
+.su-liste li + li { margin-top: 6px; }
+.sec--papier .faq summary::after { background-color: #fff; }
+.su-note { margin-top: 28px; }
+.su-bouton { margin-top: 24px; }
+.su-bouton .btn { height: auto; padding-top: 12px; padding-bottom: 12px; text-align: center; line-height: 1.35; }
