@@ -15,3 +15,19 @@
 .ta-apres { margin-top: 32px; }
 
 .nuit .faits dt small { color: #B9C2DC; }
+
+/* Simulateur dans le ticket */
+.simu { margin: 0 26px 10px; padding: 14px 16px; border-radius: 14px; background: var(--papier); display: grid; gap: 12px; }
+.simu-ligne { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px; font-weight: 500; }
+.simu-pas { display: inline-flex; align-items: center; gap: 4px; background: #fff; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--bord-fort); }
+.simu-pas button { width: 36px; height: 36px; border: 0; background: none; border-radius: 10px; font-size: 20px; line-height: 1; color: var(--encre); cursor: pointer; }
+.simu-pas button:hover:not(:disabled) { background: var(--cobalt-pale); color: var(--cobalt); }
+.simu-pas button:disabled { color: var(--bord-fort); cursor: default; }
+.simu-pas output { min-width: 22px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+.simu-case { cursor: pointer; position: relative; }
+.simu-case input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.simu-bascule { flex: none; width: 42px; height: 24px; border-radius: 999px; background: var(--bord-fort); position: relative; transition: background .15s ease; }
+.simu-bascule::after { content: ""; position: absolute; left: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(11,23,54,.25); transition: transform .15s ease; }
+.simu-case input:checked + .simu-bascule { background: var(--cobalt); }
+.simu-case input:checked + .simu-bascule::after { transform: translateX(18px); }
+.simu-case input:focus-visible + .simu-bascule { outline: 2px solid var(--cobalt); outline-offset: 2px; }

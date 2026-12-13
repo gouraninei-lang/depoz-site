@@ -18,7 +18,7 @@
   --papier: #F5F6F9;
   --blanc: #FFFFFF;
   --gris: #4A5470;
-  --sous: #7C869F;
+  --sous: #646E87;
   --bord: #E3E6EE;
   --bord-fort: #C9CEDC;
   --vert: #1E7A4C;
@@ -37,6 +37,7 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
 body { margin: 0; font-family: var(--corps); font-size: 17px; line-height: 1.6; color: var(--encre); background: var(--blanc); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; font-feature-settings: "cv11", "ss01"; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
+picture { display: contents; }
 a { color: inherit; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
@@ -294,7 +295,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ---------- Appel final ---------- */
 .appel { border-radius: 28px; background: var(--cobalt); color: #fff; padding: clamp(36px, 6vw, 72px); display: grid; gap: 28px; align-items: center; overflow: hidden; position: relative; }
 .appel .titre-l { color: #fff; max-width: 16em; }
-.appel p { color: #DCE3FF; max-width: 38em; }
+.appel p { color: #EEF1FF; max-width: 38em; }
 .appel .btn { background: #fff; color: var(--encre); }
 .appel .btn:hover { background: #EEF0FF; }
 @media (min-width: 860px) { .appel { grid-template-columns: 1fr auto; } }
@@ -311,7 +312,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .champ label, .champ legend { font-size: 14px; font-weight: 500; color: var(--encre); padding: 0; }
 .champ input[type="email"], .champ input[type="text"], .champ input[type="tel"], .champ select, .champ textarea { width: 100%; height: 50px; padding: 0 14px; border: 1px solid var(--bord-fort); border-radius: 12px; background: #fff; font-size: 16.5px; transition: border-color .15s ease, box-shadow .15s ease; }
 .champ textarea { height: auto; min-height: 120px; padding: 12px 14px; }
-.champ input::placeholder { color: #A4ACC0; }
+.champ input::placeholder { color: #8A93A8; }
 .champ input:hover { border-color: #AEB5C8; }
 .champ input:focus, .champ select:focus, .champ textarea:focus { outline: none; border-color: var(--cobalt); box-shadow: 0 0 0 4px rgba(59,91,255,.14); }
 .champs-2 { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 12px; }
@@ -387,3 +388,13 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
   @keyframes monte { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ---------- Impression ---------- */
+@media print {
+  .entete, .pied, .prevenir, .burger, .evitement, .actions, .scene-bulle { display: none !important; }
+  body { font-size: 12pt; color: #000; }
+  .nuit, .sec--papier, .fondateur { background: none !important; color: #000 !important; }
+  .nuit p, .nuit h2, .nuit h3 { color: #000 !important; }
+  .sec { padding: 24px 0; }
+  .faq details > *:not(summary) { display: block; }
+}
