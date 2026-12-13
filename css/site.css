@@ -181,15 +181,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .defile:hover .defile-piste { animation-play-state: paused; }
 .defile-liste { display: flex; align-items: center; flex: none; }
-.defile-liste li { display: inline-flex; align-items: center; height: 52px; margin-right: 14px; padding: 0 26px; border-radius: 14px; background: var(--papier); font-size: 19px; font-weight: 600; letter-spacing: -0.02em; color: var(--encre); white-space: nowrap; }
-.defile-liste li::before { content: ""; width: 8px; height: 8px; margin-right: 12px; border-radius: 50%; background: var(--cobalt); }
+.defile-liste li { display: inline-flex; align-items: center; height: 56px; margin-right: 14px; padding: 0 22px 0 10px; border-radius: 14px; background: var(--papier); font-size: 19px; font-weight: 600; letter-spacing: -0.02em; color: var(--encre); white-space: nowrap; }
+.defile-liste li img { width: 36px; height: 36px; margin-right: 12px; border-radius: 9px; flex: none; }
 @keyframes defile { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 @media (prefers-reduced-motion: reduce) {
   .defile-piste { animation: none; width: auto; flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
   .defile-liste[aria-hidden], .defile-liste li[aria-hidden] { display: none; }
   .defile-liste { flex-wrap: wrap; justify-content: center; row-gap: 10px; }
 }
-@media (max-width: 600px) { .defile-liste li { height: 44px; padding: 0 18px; font-size: 16.5px; } .defile-piste { animation-duration: 55s; } }
+@media (max-width: 600px) { .defile-liste li { height: 48px; padding: 0 16px 0 8px; font-size: 16px; } .defile-liste li img { width: 32px; height: 32px; } .defile-piste { animation-duration: 55s; } }
 
 /* ---------- Étapes (vraie séquence : 1, 2, 3) ---------- */
 .etapes { display: grid; gap: 20px; counter-reset: etape; }
