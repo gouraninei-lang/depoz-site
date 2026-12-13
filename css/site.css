@@ -154,6 +154,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .ouverture .actions { margin-top: 32px; }
 .repere { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14.5px; color: var(--gris); }
 .repere span { display: inline-flex; align-items: center; gap: 8px; }
+.repere span:first-child { display: inline; }
+.repere span:first-child::before { display: inline-block; vertical-align: middle; margin-right: 8px; }
 .repere span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--cobalt); }
 .repere strong { color: var(--encre); font-weight: 600; }
 
@@ -319,7 +321,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .champ label, .champ legend { font-size: 14px; font-weight: 500; color: var(--encre); padding: 0; }
 .champ input[type="email"], .champ input[type="text"], .champ input[type="tel"], .champ select, .champ textarea { width: 100%; height: 50px; padding: 0 14px; border: 1px solid var(--bord-fort); border-radius: 12px; background: #fff; font-size: 16.5px; transition: border-color .15s ease, box-shadow .15s ease; }
 .champ textarea { height: auto; min-height: 120px; padding: 12px 14px; }
-.champ input::placeholder { color: #8A93A8; }
+.champ input::placeholder { color: #6B7590; }
 .champ input:hover { border-color: #AEB5C8; }
 .champ input:focus, .champ select:focus, .champ textarea:focus { outline: none; border-color: var(--cobalt); box-shadow: 0 0 0 4px rgba(59,91,255,.14); }
 .champs-2 { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 12px; }
@@ -327,7 +329,7 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .choix { display: flex; flex-wrap: wrap; gap: 8px; }
 .choix label { position: relative; cursor: pointer; }
 .choix input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
-.choix span { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--bord-fort); border-radius: 10px; font-size: 15px; font-weight: 500; color: var(--encre); transition: border-color .15s ease, background .15s ease; }
+.choix span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--bord-fort); border-radius: 10px; font-size: 15px; font-weight: 500; color: var(--encre); transition: border-color .15s ease, background .15s ease; }
 .choix label:hover span { border-color: #AEB5C8; }
 .choix input:checked + span { border-color: var(--cobalt); background: var(--cobalt-pale); color: var(--cobalt-fonce); box-shadow: inset 0 0 0 1px var(--cobalt); }
 .choix input:focus-visible + span { outline: 2px solid var(--cobalt); outline-offset: 2px; }
@@ -354,11 +356,11 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .pied-marque svg { height: 30px; width: auto; }
 .pied-marque p { margin-top: 18px; max-width: 26em; line-height: 1.6; }
 .pied h2, .pied-titre { font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 14px; }
-.pied li + li { margin-top: 10px; }
+.pied li + li { margin-top: 14px; }
 .pied a { text-decoration: none; color: #B9C2DC; transition: color .15s ease; }
 .pied a:hover { color: #fff; }
 .pied-bas { margin-top: clamp(48px, 6vw, 72px); padding-top: 24px; border-top: 1px solid rgba(255,255,255,.1); display: grid; gap: 10px; font-size: 13px; color: #8591B5; }
-.pied-bas p { max-width: 90ch; }
+.pied-bas p { max-width: 72ch; }
 
 /* ---------- Pages légales ---------- */
 .legal { max-width: var(--etroit); }
@@ -405,3 +407,16 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
   .sec { padding: 24px 0; }
   .faq details > *:not(summary) { display: block; }
 }
+
+/* ---------- Finitions (passe Impeccable) ---------- */
+p, li, dd, dt, summary { text-wrap: pretty; }
+h2, h3 { text-wrap: balance; }
+.statut-lancement { margin-top: 14px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 8px 12px; border-radius: 999px; background: var(--cobalt-pale); color: var(--cobalt-fonce); font-size: 15px; font-weight: 500; line-height: 1.4; }
+.statut-lancement::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--cobalt); box-shadow: 0 0 0 4px rgba(59,91,255,.18); }
+.fondateur-texte > p.fondateur-note { font-size: 14px; color: #9AA6CB; }
+::selection { background: rgba(59,91,255,.18); color: var(--encre); }
+input, textarea { caret-color: var(--cobalt); }
+@media (max-width: 899px) { .sec--papier .duo--centre > .ticket { order: -1; } }
+.defile-pause { display: block; margin: 16px auto 0; padding: 0 14px; min-height: 36px; border: 0; border-radius: 999px; background: none; color: var(--sous); font-size: 13.5px; font-weight: 500; cursor: pointer; }
+.defile-pause:hover { color: var(--encre); background: var(--papier); }
+.defile:focus-within .defile-piste, .defile.en-pause .defile-piste { animation-play-state: paused; }

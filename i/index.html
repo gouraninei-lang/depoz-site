@@ -28,8 +28,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=15">
-<link rel="stylesheet" href="/css/p-invitation.css?v=15">
+<link rel="stylesheet" href="/css/site.css?v=16">
+<link rel="stylesheet" href="/css/p-invitation.css?v=16">
 </head>
 <body class="page-invitation">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -89,10 +89,10 @@
     </fieldset>
     <label class="piege" aria-hidden="true">Site <input name="site" type="text" tabindex="-1" autocomplete="off"></label>
     <p class="etiquette-erreur" role="alert"></p>
-    <button class="btn" type="submit">Préviens-moi du lancement</button>
+    <button class="btn" type="submit">Me prévenir du lancement</button>
   </form>
   <div class="etiquette-ok" hidden>
-    <span class="tampon">Inscrit</span>
+    <span class="tampon">C’est noté</span>
     <p>C’est noté. On t’écrit dès que Depoz ouvre dans le <span class="js-ou"></span>.</p>
     <p class="js-voisins"></p>
     <button class="btn btn--contour js-partager" type="button">Partager Depoz</button>
@@ -109,9 +109,9 @@
   <div class="wrap">
   <div class="fondateur" data-fondateur>
     <div class="fondateur-texte">
-      <p class="fondateur-sur">Offre fondateur</p>
       <h2 class="titre-m" data-si="ouvert">Une carte numérotée pour les 50 premiers.</h2>
       <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs : leur prix de lancement (3,49 € le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
+      <p data-si="ouvert" class="fondateur-note">S’inscrire ne réserve pas de carte : elles vont aux 50 premiers passages payés et déposés après l’ouverture.</p>
       <h2 class="titre-m" data-si="complet" hidden>Les 50 places sont prises.</h2>
       <p data-si="complet" hidden>Les Membres fondateurs sont au complet : les 50 cartes numérotées ont trouvé leur vendeur.</p>
     </div>
@@ -185,6 +185,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=15" defer></script>
+<script src="/js/site.js?v=16" defer></script>
 </body>
 </html>

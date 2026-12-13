@@ -58,16 +58,36 @@
     var email = $('[name=email]', form), cp = $('[name=cp]', form), erreur = $('.etiquette-erreur', form);
     var bouton = $('button[type=submit]', form), blocColis = $('.js-colis', form);
     var libelle = bouton.textContent;
-    $$('[name=profil]', form).forEach(function (r) {
-      r.addEventListener('change', function () { if (blocColis) blocColis.hidden = r.value !== 'vendeur' && r.checked; });
+    var majColis = function () {
+      var p = $('[name=profil]:checked', form);
+      if (blocColis) blocColis.hidden = !!p && p.value !== 'vendeur';
+    };
+    $$('[name=profil]', form).forEach(function (r) { r.addEventListener('change', majColis); });
+    majColis();
+    // Erreur reliée au champ fautif (lecteurs d'écran) et effacée dès qu'on corrige.
+    if (!erreur.id) erreur.id = (form.id || 'f' + Math.random().toString(36).slice(2, 7)) + '-erreur';
+    var signaler = function (champ, texte) {
+      erreur.textContent = texte;
+      champ.setAttribute('aria-invalid', 'true');
+      champ.setAttribute('aria-describedby', erreur.id);
+      champ.focus();
+    };
+    [email, cp].forEach(function (champ) {
+      champ.addEventListener('input', function () {
+        if (champ.getAttribute('aria-invalid')) { champ.removeAttribute('aria-invalid'); erreur.textContent = ''; }
+      });
+    });
+    email.addEventListener('blur', function () {
+      var v = email.value.trim();
+      if (v && !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(v)) { erreur.textContent = 'Vérifie ton adresse e-mail.'; email.setAttribute('aria-invalid', 'true'); email.setAttribute('aria-describedby', erreur.id); }
     });
     cp.addEventListener('input', function () { cp.value = cp.value.replace(/\D/g, '').slice(0, 5); });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       erreur.textContent = '';
       var mail = email.value.trim();
-      if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)) { erreur.textContent = 'Vérifie ton adresse e-mail.'; email.focus(); return; }
-      if (!/^\d{5}$/.test(cp.value)) { erreur.textContent = 'Le code postal fait 5 chiffres.'; cp.focus(); return; }
+      if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)) { signaler(email, 'Vérifie ton adresse e-mail.'); return; }
+      if (!/^\d{5}$/.test(cp.value)) { signaler(cp, 'Le code postal fait 5 chiffres.'); return; }
       var profil = ($('[name=profil]:checked', form) || {}).value || 'vendeur';
       var colis = profil === 'depozeur' ? 'depozeur' : (($('[name=colis]:checked', form) || {}).value || '');
       bouton.disabled = true; bouton.textContent = 'Envoi…';
@@ -78,7 +98,7 @@
         .then(function (j) {
           var ok = $('.etiquette-ok', form.parentNode), n = +j.voisins || 0;
           $('.js-ou', ok).textContent = cp.value;
-          $('.js-voisins', ok).textContent = n > 1 ? 'Vous êtes déjà ' + n + ' inscrits dans le ' + cp.value + '. Plus il y a d’inscrits près de chez toi, plus on ouvre vite.' : 'Plus il y a d’inscrits près de chez toi, plus on ouvre vite.';
+          $('.js-voisins', ok).textContent = n > 1 ? 'Déjà ' + n + ' inscrits dans le ' + cp.value + '. Plus il y a d’inscrits près de chez toi, plus on ouvre vite.' : 'Plus il y a d’inscrits près de chez toi, plus on ouvre vite.';
           form.hidden = true; ok.hidden = false; ok.setAttribute('tabindex', '-1'); ok.focus({ preventScroll: true });
         })
         .catch(function (err) {
@@ -203,5 +223,15 @@
     var copie = liste.cloneNode(true);
     copie.setAttribute('aria-hidden', 'true');
     piste.appendChild(copie);
+    // WCAG 2.2.2 : tout mouvement continu doit pouvoir être arrêté.
+    var pause = doc.createElement('button');
+    pause.type = 'button'; pause.className = 'defile-pause'; pause.textContent = 'Mettre en pause';
+    pause.setAttribute('aria-pressed', 'false');
+    pause.addEventListener('click', function () {
+      var arret = defile.classList.toggle('en-pause');
+      pause.textContent = arret ? 'Reprendre le défilement' : 'Mettre en pause';
+      pause.setAttribute('aria-pressed', arret ? 'true' : 'false');
+    });
+    defile.appendChild(pause);
   }
 })();

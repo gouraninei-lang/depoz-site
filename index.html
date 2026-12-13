@@ -29,7 +29,7 @@
 <link rel="preload" href="/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" as="image" type="image/webp" href="/img/photos/siege-1080.webp" imagesrcset="/img/photos/siege-540.webp 540w, /img/photos/siege-1080.webp 1080w" imagesizes="(min-width: 900px) 520px, 92vw" fetchpriority="high">
-<link rel="stylesheet" href="/css/site.css?v=15">
+<link rel="stylesheet" href="/css/site.css?v=16">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://depozcolis.fr/#org","name":"Depoz","url":"https://depozcolis.fr/","logo":"https://depozcolis.fr/img/icone-512.png","email":"contact@depozcolis.fr","sameAs":["https://www.tiktok.com/@depoz.fr"],"areaServed":{"@type":"City","name":"Strasbourg"}},{"@type":"WebSite","@id":"https://depozcolis.fr/#site","url":"https://depozcolis.fr/","name":"Depoz","inLanguage":"fr-FR","publisher":{"@id":"https://depozcolis.fr/#org"}},{"@type":"Service","name":"Dépôt de colis Vinted au point relais","serviceType":"Récupération de colis à domicile et dépôt en point relais","provider":{"@id":"https://depozcolis.fr/#org"},"areaServed":{"@type":"City","name":"Strasbourg"},"offers":{"@type":"Offer","price":"3.49","priceCurrency":"EUR","description":"Le passage, pour 1 ou 2 colis","url":"https://depozcolis.fr/tarifs.html","availability":"https://schema.org/PreOrder"},"description":"Un Depozeur vérifié récupère tes colis Vinted chez toi et les dépose au point relais."}]}</script>
 </head>
 <body class="page-index">
@@ -48,19 +48,16 @@
     <div>
       <h1 class="titre-xl">Tes colis Vinted partent aujourd’hui. <span class="bleu">Pas toi.</span></h1>
       <p class="chapo">Tu as vendu sur Vinted ? Un Depozeur passe chez toi, récupère tes colis et les dépose au point relais. Tu reçois la photo du dépôt dans l’app.</p>
+      <p class="statut-lancement">Ouverture bientôt à Strasbourg. On te prévient par e-mail.</p>
       <div class="actions">
-        <a class="btn" href="/lancement.html">Me prévenir du lancement</a>
+        <a class="btn" href="#prevenir">Me prévenir du lancement</a>
         <a class="lien lien--fleche" href="/comment-ca-marche.html">Comment ça marche</a>
       </div>
-      <p class="repere"><span><strong>3,49 €</strong>&nbsp;le passage, 1 ou 2 colis</span><span>Bientôt à Strasbourg et alentours</span><span>Bientôt sur iPhone et Android</span></p>
+      <p class="repere"><span><strong>3,49&nbsp;€</strong> le passage, 1 ou 2 colis</span><span>Strasbourg et alentours</span><span>iPhone et Android</span></p>
     </div>
     <div class="scene">
       <div class="scene-photo"><picture><source type="image/webp" srcset="/img/photos/siege-540.webp 540w, /img/photos/siege-1080.webp 1080w" sizes="(min-width: 900px) 520px, 92vw"><img src="/img/photos/siege.jpg" alt="Des colis Vinted étiquetés posés sur le siège passager d’une voiture" width="1080" height="1920" fetchpriority="high"></picture></div>
       <div class="tel"><picture><source type="image/webp" srcset="/img/ecrans/suivi-400.webp 400w, /img/ecrans/suivi-642.webp 642w" sizes="(min-width: 900px) 280px, 64vw"><img src="/img/ecrans/suivi.jpg" alt="Écran de suivi de l’app Depoz : le Depozeur arrive, avec le code de remise" width="642" height="1389"></picture></div>
-      <div class="scene-bulle" aria-hidden="true">
-        <span class="pastille"><svg viewBox="0 0 20 20" fill="none"><path d="M5 10.5l3.2 3.2L15 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <div><b>Colis déposés</b><span>Photo du reçu à 18:41</span></div>
-      </div>
     </div>
   </div>
 </section>
@@ -111,8 +108,8 @@
 <section class="sec sec--papier">
   <div class="wrap duo duo--centre">
     <div class="suite">
-      <h2 class="titre-l">Le prix est affiché avant de réserver.</h2>
-      <p class="chapo">Tu paies le passage, pas le colis : deux colis coûtent le même prix qu’un seul.</p>
+      <h2 class="titre-l">Deux colis, même prix qu’un seul.</h2>
+      <p class="chapo">Tu paies le passage, pas le colis. Le prix est affiché avant de réserver.</p>
       <dl class="faits">
         <div><dt>Carnet de 10 passages + 1 offert<small>Pour ceux qui vendent chaque semaine. Sans abonnement, sans date limite.</small></dt><dd>34,90 €</dd></div>
         <div><dt>Fidélité<small>Après 10 passages payés et déposés, le suivant est à moitié prix.</small></dt><dd>−50 %</dd></div>
@@ -126,17 +123,17 @@
         <div><dt>Colis en plus<small>par colis, à partir du 3<sup>e</sup></small></dt><dd>+ 0,50 €</dd></div>
         <div><dt>Point de dépôt éloigné<small>s’il est à plus de 1,5 km de chez toi</small></dt><dd>+ 1,00 €</dd></div>
       </dl>
-      <p class="ticket-total"><span>Le plus souvent</span><strong>3,49 €</strong></p>
+      <p class="ticket-total"><span>Pour 1 ou 2 colis</span><strong>3,49&nbsp;€</strong></p>
       <div class="ticket-code" aria-hidden="true"></div>
     </div>
   </div>
   <div class="wrap fondateur-zone">
   <div class="fondateur" data-fondateur>
     <div class="fondateur-texte">
-      <p class="fondateur-sur">Offre fondateur</p>
       <h3 class="titre-m" data-si="ouvert">Ton prix de lancement, garanti 12 mois.</h3>
       <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs : leur prix de lancement (3,49 € le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
-      <p data-si="ouvert"><a class="lien" href="/lancement.html">Me prévenir du lancement</a></p>
+      <p data-si="ouvert" class="fondateur-note">S’inscrire ne réserve pas de carte : elles vont aux 50 premiers passages payés et déposés après l’ouverture.</p>
+      <p data-si="ouvert"><a class="lien" href="#prevenir">Me prévenir du lancement</a></p>
       <p class="titre-m" data-si="complet" hidden>Les 50 places sont prises.</p>
       <p data-si="complet" hidden>Les Membres fondateurs sont au complet : les 50 cartes numérotées ont trouvé leur vendeur.</p>
     </div>
@@ -171,14 +168,14 @@
 <section class="sec nuit">
   <div class="wrap">
     <div class="entete-sec">
-      <h2 class="titre-l">Deux garanties, écrites noir sur blanc.</h2>
+      <h2 class="titre-l">Deux garanties, écrites en clair.</h2>
       <p class="chapo">Si quelque chose se passe mal, tu sais à l’avance ce que tu récupères.</p>
     </div>
     <div class="garanties">
       <div>
         <span class="montant">Remboursé</span>
         <h3>Pas déposé à temps, passage remboursé</h3>
-        <p>Si tes colis ne sont pas déposés une heure après la fin de ton créneau (ou à 22 h pour un passage « dès que possible »), tu récupères le prix du passage depuis l’app. Ils sont quand même déposés au plus vite.</p>
+        <p>Si tes colis ne sont pas déposés une heure après la fin de ton créneau (ou à 22 h pour un passage « dès que possible »), le prix du passage revient sur ton crédit Depoz, depuis l’app. Ils sont quand même déposés au plus vite.</p>
       </div>
       <div>
         <span class="montant">100 €</span>
@@ -186,7 +183,7 @@
         <p>Entre la photo d’enlèvement et la photo du dépôt, chaque colis est couvert en cas de perte, de vol ou de dommage, sur justificatif et dans la limite de son prix de vente.</p>
       </div>
     </div>
-    <p style="margin-top:32px"><a class="btn btn--contour" href="/garanties.html">Lire les garanties en détail</a></p>
+    <p style="margin-top:32px"><a class="lien" href="/garanties.html">Lire les garanties en détail</a></p>
   </div>
 </section>
 
@@ -213,16 +210,16 @@
       <details><summary>Mes colis doivent-ils être prêts ?</summary><p>Oui : emballés, fermés et étiquetés (ou avec le QR code de dépôt).</p></details>
       <details><summary>Je ne serai pas là, c’est possible ?</summary><p>Oui. Laisse ton sac fermé devant ta porte ou chez ton gardien. Tu reçois une photo à l’enlèvement et une au dépôt.</p></details>
       <details><summary>Et si mon relais est plein ou fermé ?</summary><p>Ton Depozeur dépose au point le plus proche du même transporteur.</p></details>
-      <details><summary>Faut-il recharger un crédit ?</summary><p>Non. Tu paies chaque passage quand tu réserves. Si tu envoies souvent, le carnet coûte 34,90 € : 10 passages + 1 offert, sans abonnement et sans date limite.</p></details>
+      <details><summary>Faut-il recharger un crédit ?</summary><p>Non, rien d’obligatoire. Tu paies chaque passage par carte quand tu réserves. Ton crédit Depoz sert seulement aux carnets et aux remboursements. Si tu envoies souvent, le carnet coûte 34,90 € : 10 passages + 1 offert, sans abonnement et sans date limite.</p></details>
     </div>
   </div>
 </section>
-</main>
+
 
 <section class="prevenir" id="prevenir" aria-labelledby="prevenir-titre">
   <div class="wrap duo duo--centre">
     <div>
-      <h2 class="titre-l" id="prevenir-titre">Sois prévenu le jour où Depoz ouvre chez toi.</h2>
+      <h2 class="titre-l" id="prevenir-titre">On te prévient le jour où Depoz ouvre chez toi.</h2>
       <p class="chapo">On commence par Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail et ton code postal : on t’écrit une seule fois, le jour de l’ouverture.</p>
     </div>
     <div class="etiquette">
@@ -248,10 +245,10 @@
     </fieldset>
     <label class="piege" aria-hidden="true">Site <input name="site" type="text" tabindex="-1" autocomplete="off"></label>
     <p class="etiquette-erreur" role="alert"></p>
-    <button class="btn" type="submit">Préviens-moi du lancement</button>
+    <button class="btn" type="submit">Me prévenir du lancement</button>
   </form>
   <div class="etiquette-ok" hidden>
-    <span class="tampon">Inscrit</span>
+    <span class="tampon">C’est noté</span>
     <p class="etiquette-ok-titre">C’est noté. On t’écrit dès que Depoz ouvre dans le <span class="js-ou"></span>.</p>
     <p class="js-voisins"></p>
     <button class="btn btn--contour js-partager" type="button">Partager Depoz</button>
@@ -263,6 +260,7 @@
 </div>
   </div>
 </section>
+</main>
 <footer class="pied">
   <div class="wrap">
     <div class="pied-haut">
@@ -306,6 +304,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=15" defer></script>
+<script src="/js/site.js?v=16" defer></script>
 </body>
 </html>

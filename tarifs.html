@@ -28,8 +28,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/inter-600.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=15">
-<link rel="stylesheet" href="/css/p-tarifs.css?v=15">
+<link rel="stylesheet" href="/css/site.css?v=16">
+<link rel="stylesheet" href="/css/p-tarifs.css?v=16">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Depoz","item":"https://depozcolis.fr/"},{"@type":"ListItem","position":2,"name":"Tarifs","item":"https://depozcolis.fr/tarifs.html"}]}</script>
 </head>
 <body class="page-tarifs">
@@ -48,7 +48,7 @@
     <h1 class="titre-xl"><span class="bleu">3,49&nbsp;€</span> le passage.</h1>
     <p class="chapo">Pour 1 ou 2 colis. S’y ajoutent, seulement s’ils te concernent, 0,50&nbsp;€ par colis à partir du 3<sup>e</sup> et 1,00&nbsp;€ si le point de dépôt est éloigné. Sans abonnement.</p>
     <div class="actions">
-      <a class="btn" href="/lancement.html">Me prévenir du lancement</a>
+      <a class="btn" href="#prevenir">Me prévenir du lancement</a>
       <a class="lien lien--fleche" href="/comment-ca-marche.html">Comment ça marche</a>
     </div>
   </div>
@@ -93,10 +93,10 @@
   <div class="wrap fondateur-zone">
   <div class="fondateur" data-fondateur>
     <div class="fondateur-texte">
-      <p class="fondateur-sur">Offre fondateur</p>
       <h2 class="titre-m" data-si="ouvert">Ton prix de lancement, garanti 12 mois.</h2>
       <p data-si="ouvert">Les 50 premiers vendeurs à faire un passage payé et déposé deviennent Membres fondateurs&nbsp;: leur prix de lancement (3,49&nbsp;€ le passage) est garanti 12 mois, même si le prix change. Chacun reçoit sa carte numérotée, de 1 à 50.</p>
-      <p data-si="ouvert"><a class="lien" href="/lancement.html">Me prévenir du lancement</a></p>
+      <p data-si="ouvert" class="fondateur-note">S’inscrire ne réserve pas de carte : elles vont aux 50 premiers passages payés et déposés après l’ouverture.</p>
+      <p data-si="ouvert"><a class="lien" href="#prevenir">Me prévenir du lancement</a></p>
       <p class="titre-m" data-si="complet" hidden>Les 50 places sont prises.</p>
       <p data-si="complet" hidden>Les Membres fondateurs sont au complet&nbsp;: les 50 cartes numérotées ont trouvé leur vendeur.</p>
     </div>
@@ -235,12 +235,12 @@
     </div>
   </div>
 </section>
-</main>
+
 
 <section class="prevenir" id="prevenir" aria-labelledby="prevenir-titre">
   <div class="wrap duo duo--centre">
     <div>
-      <h2 class="titre-l" id="prevenir-titre">Sois prévenu le jour où Depoz ouvre chez toi.</h2>
+      <h2 class="titre-l" id="prevenir-titre">On te prévient le jour où Depoz ouvre chez toi.</h2>
       <p class="chapo">On commence par Strasbourg et ses alentours, quartier par quartier. Laisse ton e-mail et ton code postal : on t’écrit une seule fois, le jour de l’ouverture.</p>
     </div>
     <div class="etiquette">
@@ -266,10 +266,10 @@
     </fieldset>
     <label class="piege" aria-hidden="true">Site <input name="site" type="text" tabindex="-1" autocomplete="off"></label>
     <p class="etiquette-erreur" role="alert"></p>
-    <button class="btn" type="submit">Préviens-moi du lancement</button>
+    <button class="btn" type="submit">Me prévenir du lancement</button>
   </form>
   <div class="etiquette-ok" hidden>
-    <span class="tampon">Inscrit</span>
+    <span class="tampon">C’est noté</span>
     <p class="etiquette-ok-titre">C’est noté. On t’écrit dès que Depoz ouvre dans le <span class="js-ou"></span>.</p>
     <p class="js-voisins"></p>
     <button class="btn btn--contour js-partager" type="button">Partager Depoz</button>
@@ -281,6 +281,7 @@
 </div>
   </div>
 </section>
+</main>
 <footer class="pied">
   <div class="wrap">
     <div class="pied-haut">
@@ -324,6 +325,6 @@
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=15" defer></script>
+<script src="/js/site.js?v=16" defer></script>
 </body>
 </html>
