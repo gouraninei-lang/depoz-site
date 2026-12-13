@@ -177,19 +177,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ---------- Bande transporteurs (défilement de gauche à droite) ---------- */
 .defile { border-top: 1px solid var(--bord); border-bottom: 1px solid var(--bord); padding: 26px 0 30px; overflow: hidden; }
 .defile-titre { text-align: center; font-size: 14.5px; color: var(--sous); margin-bottom: 18px; padding: 0 var(--gout); }
-.defile-piste { display: flex; width: max-content; animation: defile 70s linear infinite;
+.defile-piste { display: flex; justify-content: center; }
+.defile-pret .defile-piste { justify-content: flex-start; width: max-content; animation: defile 70s linear infinite;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .defile:hover .defile-piste { animation-play-state: paused; }
-.defile-liste { display: flex; align-items: center; flex: none; }
+.defile-liste { display: flex; align-items: center; flex: none; flex-wrap: wrap; justify-content: center; row-gap: 10px; }
+.defile-pret .defile-liste { flex-wrap: nowrap; }
 .defile-liste li { display: inline-flex; align-items: center; height: 56px; margin-right: 14px; padding: 0 22px 0 10px; border-radius: 14px; background: var(--papier); font-size: 19px; font-weight: 600; letter-spacing: -0.02em; color: var(--encre); white-space: nowrap; }
 .defile-liste li img { width: 36px; height: 36px; margin-right: 12px; border-radius: 9px; flex: none; }
 @keyframes defile { from { transform: translateX(-50%); } to { transform: translateX(0); } }
-@media (prefers-reduced-motion: reduce) {
-  .defile-piste { animation: none; width: auto; flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
-  .defile-liste[aria-hidden], .defile-liste li[aria-hidden] { display: none; }
-  .defile-liste { flex-wrap: wrap; justify-content: center; row-gap: 10px; }
-}
-@media (max-width: 600px) { .defile-liste li { height: 48px; padding: 0 16px 0 8px; font-size: 16px; } .defile-liste li img { width: 32px; height: 32px; } .defile-piste { animation-duration: 55s; } }
+@media (max-width: 600px) { .defile-liste li { height: 48px; padding: 0 16px 0 8px; font-size: 16px; } .defile-liste li img { width: 32px; height: 32px; } .defile-pret .defile-piste { animation-duration: 55s; } }
 
 /* ---------- Étapes (vraie séquence : 1, 2, 3) ---------- */
 .etapes { display: grid; gap: 20px; counter-reset: etape; }
@@ -345,7 +342,7 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 .etiquette-ok { padding: 32px 24px; display: grid; gap: 12px; }
 .etiquette-ok .tampon { display: inline-flex; align-items: center; gap: 8px; justify-self: start; padding: 6px 12px; border-radius: 999px; background: #E8F5EE; color: var(--vert); font-weight: 600; font-size: 14px; }
 .etiquette-ok .tampon::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--vert); }
-.etiquette-ok h3 { font-weight: 600; font-size: 24px; letter-spacing: -0.025em; line-height: 1.25; }
+.etiquette-ok h3, .etiquette-ok-titre { font-weight: 600; font-size: 24px; letter-spacing: -0.025em; line-height: 1.25; }
 .etiquette-ok p { color: var(--gris); }
 @media (max-width: 899px) { .etiquette { justify-self: stretch; } }
 @media (max-width: 420px) { .champs-2 { grid-template-columns: 1fr; } }
@@ -356,7 +353,7 @@ fieldset.champ { border: 0; margin: 0; padding: 0; min-width: 0; }
 @media (min-width: 860px) { .pied-haut { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
 .pied-marque svg { height: 30px; width: auto; }
 .pied-marque p { margin-top: 18px; max-width: 26em; line-height: 1.6; }
-.pied h2 { font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 14px; }
+.pied h2, .pied-titre { font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 14px; }
 .pied li + li { margin-top: 10px; }
 .pied a { text-decoration: none; color: #B9C2DC; transition: color .15s ease; }
 .pied a:hover { color: #fff; }

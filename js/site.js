@@ -188,4 +188,20 @@
     simu.hidden = false;
     maj();
   });
+
+  /* ---------- Bande des transporteurs : défilement continu ---------- */
+  var defile = $('.defile');
+  var calme = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (defile && !calme) {
+    var piste = $('.defile-piste', defile), liste = $('.defile-liste', defile);
+    var modele = liste.innerHTML;
+    defile.classList.add('defile-pret');
+    // Une liste au moins aussi large que l'écran, puis une copie identique pour boucler sans trou.
+    var garde = 0;
+    while (liste.offsetWidth < window.innerWidth * 1.2 && garde++ < 6) liste.insertAdjacentHTML('beforeend', modele);
+    $$('li', liste).forEach(function (li, i) { if (i >= 7) li.setAttribute('aria-hidden', 'true'); });
+    var copie = liste.cloneNode(true);
+    copie.setAttribute('aria-hidden', 'true');
+    piste.appendChild(copie);
+  }
 })();
