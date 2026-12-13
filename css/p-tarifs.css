@@ -31,3 +31,8 @@
 .simu-case input:checked + .simu-bascule { background: var(--cobalt); }
 .simu-case input:checked + .simu-bascule::after { transform: translateX(18px); }
 .simu-case input:focus-visible + .simu-bascule { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+
+/* Ticket dans le haut de page (fond blanc) */
+.tete-page .ticket-total::before, .tete-page .ticket-total::after { background: #fff; box-shadow: inset 0 0 0 1px var(--bord); }
+.tete-page .ta-ticket { justify-self: end; }
+@media (max-width: 899px) { .tete-page .ta-ticket { justify-self: stretch; } }

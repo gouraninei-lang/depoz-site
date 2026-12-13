@@ -195,11 +195,12 @@
       q('data-simu-n').textContent = n;
       q('data-simu-titre').textContent = 'Ton passage\u00a0: ' + n + ' colis';
       q('data-simu-detail').innerHTML = extra === 0 ? 'à partir du 3<sup>e</sup> colis'
-        : (extra === 1 ? '3<sup>e</sup> colis, 0,50\u00a0€' : ord(3) + ' au ' + ord(n) + ' colis, ' + extra + ' × 0,50\u00a0€');
+        : (extra === 1 ? '3<sup>e</sup> colis, 0,50\u00a0€' : extra === 2 ? '3<sup>e</sup> et 4<sup>e</sup> colis, 2 × 0,50\u00a0€' : ord(3) + ' au ' + ord(n) + ' colis, ' + extra + ' × 0,50\u00a0€');
       q('data-simu-plusv').textContent = extra ? '+ ' + eur(extra * 0.5) : '0,00\u00a0€';
       q('data-simu-loind').textContent = estLoin ? 'relais à plus de 1,5\u00a0km' : 'relais à 1,5\u00a0km ou moins';
       q('data-simu-loinv').textContent = estLoin ? '+ 1,00\u00a0€' : '0,00\u00a0€';
-      q('data-simu-total').textContent = eur(total);
+      var t = q('data-simu-total');
+      if (t.textContent !== eur(total)) { t.textContent = eur(total); t.classList.remove('reimprime'); void t.offsetWidth; t.classList.add('reimprime'); }
       moins.disabled = n <= 1; plus.disabled = n >= MAX;
     }
     moins.addEventListener('click', function () { if (n > 1) { n--; maj(); } });
