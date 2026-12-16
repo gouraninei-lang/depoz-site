@@ -97,8 +97,8 @@
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || j.error) throw new Error(j.error || 'Erreur'); return j; }); })
         .then(function (j) {
           var ok = $('.etiquette-ok', form.parentNode), n = +j.voisins || 0;
-          $('.js-ou', ok).textContent = cp.value;
-          $('.js-voisins', ok).textContent = n > 1 ? 'Déjà ' + n + ' inscrits dans le ' + cp.value + '. Plus il y a d’inscrits près de chez toi, plus on ouvre vite.' : 'Plus il y a d’inscrits près de chez toi, plus on ouvre vite.';
+          var ou = $('.js-ou', ok); if (ou) ou.textContent = cp.value;
+          $('.js-voisins', ok).textContent = n > 1 ? 'Déjà ' + n + ' inscrits dans le ' + cp.value + '. Tu recevras un e-mail dès que c’est prêt.' : 'Tu recevras un e-mail dès que c’est prêt.';
           var chien = form.closest('.etiquette') && $('.etiquette-chien', form.closest('.etiquette'));
           if (chien) chien.src = '/img/mascotte/chien-bravo.svg';
           form.hidden = true; ok.hidden = false; ok.setAttribute('tabindex', '-1'); ok.focus({ preventScroll: true });
