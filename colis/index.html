@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Depoz</title></head>
+<body>
+<p>Page technique de l’app Depoz : elle vérifie sur le téléphone qu’un colis est visible sur une photo. La photo n’est envoyée nulle part.</p>
+<!-- Modèle : TinyCLIP (Microsoft, licence MIT), partie image seulement. Textes comparés : colis.json -->
+<script type="module">
+const dire = (o) => { if (window.ReactNativeWebView) window.ReactNativeWebView.postMessage(JSON.stringify(o)); else { window.dernier = o; console.log(JSON.stringify(o)); } };
+const CDN = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/';
+let session = null, ort = null, ref = null;
+try {
+  ort = await import(CDN + 'ort.wasm.min.mjs');
+  ort.env.wasm.wasmPaths = CDN; ort.env.wasm.numThreads = 1;
+  const [j, m] = await Promise.all([fetch('colis.json').then((r) => { if (!r.ok) throw new Error('json'); return r.json(); }), fetch('colis.onnx').then((r) => { if (!r.ok) throw new Error('modele'); return r.arrayBuffer(); })]);
+  const b = Uint8Array.from(atob(j.vecteurs), (c) => c.charCodeAt(0));
+  ref = { ...j, v: Array.from(new Int8Array(b.buffer), (x) => x / j.div) };
+  session = await ort.InferenceSession.create(new Uint8Array(m), { executionProviders: ['wasm'] });
+  dire({ type: 'pret' });
+} catch (e) { dire({ type: 'erreur', message: String(e) }); }
+const MOY = [0.48145466, 0.4578275, 0.40821073], ECT = [0.26862954, 0.26130258, 0.27577711];
+async function noter(img, sx, sy, sl, sh) {
+  const c = document.createElement('canvas'); c.width = c.height = 224;
+  const x = c.getContext('2d', { willReadFrequently: true }); x.imageSmoothingQuality = 'high'; x.drawImage(img, sx, sy, sl, sh, 0, 0, 224, 224);
+  const d = x.getImageData(0, 0, 224, 224).data, n = 224 * 224, f = new Float32Array(3 * n);
+  for (let i = 0; i < n; i++) for (let k = 0; k < 3; k++) f[k * n + i] = (d[i * 4 + k] / 255 - MOY[k]) / ECT[k];
+  const e = (await session.run({ pixel_values: new ort.Tensor('float32', f, [1, 3, 224, 224]) })).image_embeds.data;
+  const norme = Math.hypot(...e), D = ref.dim, l = [];
+  for (let t = 0; t < ref.v.length / D; t++) { let s = 0; for (let i = 0; i < D; i++) s += ref.v[t * D + i] * e[i]; l.push(ref.echelle * s / norme); }
+  const m = Math.max(...l), p = l.map((v) => Math.exp(v - m)), tot = p.reduce((a, v) => a + v, 0);
+  return { score: p.slice(0, ref.positifs).reduce((a, v) => a + v, 0) / tot, texte: ref.textes[l.indexOf(m)] };
+}
+// Note la photo entière (carré central) et, si besoin, le milieu agrandi : un petit colis au centre compte aussi
+window.analyser = async (id, src) => {
+  try {
+    const img = new Image(); img.crossOrigin = 'anonymous';
+    await new Promise((ok, ko) => { img.onload = ok; img.onerror = () => ko(new Error('image illisible')); img.src = src.startsWith('http') ? src : 'data:image/jpeg;base64,' + src; });
+    const L = img.naturalWidth, H = img.naturalHeight, c = Math.min(L, H), t0 = performance.now();
+    let r = await noter(img, (L - c) / 2, (H - c) / 2, c, c);
+    if (r.score < 0.5) { const p = c * 0.6, z = await noter(img, (L - p) / 2, (H - p) / 2, p, p); if (z.score > r.score) r = z; }
+    dire({ type: 'resultat', id, ...r, ms: Math.round(performance.now() - t0) });
+  } catch (e) { dire({ type: 'resultat', id, erreur: String(e) }); }
+};
+</script>
+</body></html>
